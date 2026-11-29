@@ -1,0 +1,67 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T00:42:47+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Liberal/National Coalition wins a majority of seats in both the Legislative Assembly and the Legislative Council, forming the new government in Victoria.",
+   "due": "2026-11-29",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the special exhibition 100 Days of Deception Special Exhibition: 1932 Gyeongseong, Becoming a Spy will open on November 29, 2026 at the Seoul Museum of History.",
+   "due": "2026-11-29",
+   "topic": "culture",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the Democratic Progressive Party wins control of 10 of Taiwan's 22 local governments, increasing their share from the previous election.",
+   "due": "2026-12-06",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the Liberal–National Coalition wins the majority in the Legislative Assembly.",
+   "due": "2026-12-06",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Flamingo Revolution in Albania will continue, with clashes between protesters and police in Tirana and other major cities, resulting in at least 30 people being injured and several protesters being arrested by the end of Sunday, 6 December 2026.",
+   "due": "2026-12-06",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that attacks on health facilities in Gaza will continue, with another facility being targeted by an Israeli airstrike.",
+   "due": "2026-12-06",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Blue Nile campaign in Sudan will continue with at least one more area being recaptured by Sudan's armed forces, possibly in Ad-Damazin or nearby regions.",
+   "due": "2026-12-06",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a prominent individual faces charges including corruption, embezzlement, and money laundering by the end of Sunday, 6 December 2026, with the investigation focusing on their alleged involvement in the collapse of a major financial institution in Paraguay.",
+   "due": "2026-12-06",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Argentine government files an appeal to a higher international body regarding the International Tribunal's decision, and the case is still pending by the end of Sunday, 6 December 2026, with no final ruling having been made.",
+   "due": "2026-12-06",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration, and the United States does not respond with a formal complaint or counter-action.",
+   "due": "2026-12-06",
+   "topic": "politics",
+   "confidence": "medium"
+  }
+ ]
+}

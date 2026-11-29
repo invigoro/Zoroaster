@@ -1,0 +1,38 @@
+{
+ "date": "2026-11-28",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 328,
+ "precision": {
+  "model": {
+   "10": 0.1,
+   "50": 0.16,
+   "100": 0.17,
+   "1000": 0.058
+  },
+  "edits yesterday": {
+   "10": 0.2,
+   "50": 0.12,
+   "100": 0.08,
+   "1000": 0.039
+  }
+ },
+ "hits": [
+  "List of mathematical discoveries made with artificial intelligence",
+  "Run Away with Me",
+  "P. J. Gallagher (comedian)",
+  "Andrea Stewart-Cousins",
+  "Strobe Talbott",
+  "2026 CONCACAF W Championship",
+  "Descent to Undermountain",
+  "2026 Players Championship Finals",
+  "Naga, Camarines Sur",
+  "Konstantin Lifschitz",
+  "Herman Mashaba",
+  "Ilia Malinin",
+  "Sweetpea (TV series)",
+  "Bejani Chauke",
+  "Juary",
+  "May Grace Parry",
+  "2026–27 Biathlon World Cup"
+ ]
+}

@@ -1,39 +1,38 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-28",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 289,
+ "mass_editors": 328,
  "precision": {
   "model": {
-   "10": 0.3,
-   "50": 0.26,
-   "100": 0.18,
-   "1000": 0.066
+   "10": 0.1,
+   "50": 0.16,
+   "100": 0.17,
+   "1000": 0.058
   },
   "edits yesterday": {
-   "10": 0.0,
-   "50": 0.06,
+   "10": 0.2,
+   "50": 0.12,
    "100": 0.08,
-   "1000": 0.043
+   "1000": 0.039
   }
  },
  "hits": [
-  "Focker-in-Law",
-  "Hohhot Shengle International Airport",
-  "2028 Libertarian Party presidential primaries",
-  "2026–27 Biathlon World Cup",
-  "2026 FIFA U-17 World Cup",
-  "Macy's Thanksgiving Day Parade",
-  "2026 Davis Cup Finals",
-  "2026 Serbian presidential election",
-  "NFL on Thanksgiving Day",
-  "Fool Night",
-  "The Hunting Wives",
-  "Max Balegde",
+  "List of mathematical discoveries made with artificial intelligence",
+  "Run Away with Me",
+  "P. J. Gallagher (comedian)",
+  "Andrea Stewart-Cousins",
   "Strobe Talbott",
-  "Bea Millan-Windorski",
-  "Ingvar Jónsson",
-  "Nigel Starmer-Smith",
-  "Yellowjackets season 4",
-  "2027 FIBA Basketball World Cup qualification (Asia)"
+  "2026 CONCACAF W Championship",
+  "Descent to Undermountain",
+  "2026 Players Championship Finals",
+  "Naga, Camarines Sur",
+  "Konstantin Lifschitz",
+  "Herman Mashaba",
+  "Ilia Malinin",
+  "Sweetpea (TV series)",
+  "Bejani Chauke",
+  "Juary",
+  "May Grace Parry",
+  "2026–27 Biathlon World Cup"
  ]
 }
