@@ -1,10 +1,10 @@
 {
- "day": "2026-11-29",
- "updated": "2026-11-29T00:42:49+00:00",
+ "day": "2026-11-30",
+ "updated": "2026-11-30T00:41:41+00:00",
  "steps": {
-  "predict 2026-11-29": "ok",
-  "score 2026-11-28": "ok",
-  "prophesy 2026-11-29": "ok",
+  "predict 2026-11-30": "ok",
+  "score 2026-11-29": "ok",
+  "prophesy 2026-11-30": "ok",
   "refresh the forecasts page": "ok",
   "build the site": "ok"
  }

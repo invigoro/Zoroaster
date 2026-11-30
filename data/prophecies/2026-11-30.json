@@ -1,0 +1,67 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T00:41:39+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Liberal/National Coalition wins the 2026 Victorian state election with 58 seats, while the Victorian Labor Party wins 3 seats, the Greens win 7 seats, and 20 seats remain in doubt.",
+   "due": "2026-11-30",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Student List and Ecological Uprising will announce a joint candidate for the presidential election, but the final outcome remains uncertain.",
+   "due": "2026-12-07",
+   "topic": "politics",
+   "confidence": "low"
+  },
+  {
+   "text": "I predict that the next Israeli airstrike in Gaza will target a military site in the Al-Shati refugee camp, resulting in several casualties.",
+   "due": "2026-12-07",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Democratic Progressive Party wins control of 10 of Taiwan's 22 local governments, increasing their share from the previous election.",
+   "due": "2026-12-07",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the Liberal–National Coalition wins the majority in the Legislative Assembly.",
+   "due": "2026-12-07",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the number of closed garment factories in Bangladesh will increase to around 400 by the end of Monday, 7 December 2026, and there will be at least one fatality during the clashes.",
+   "due": "2026-12-07",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Flamingo Revolution in Albania will continue, with at least five more protesters arrested in Tirana.",
+   "due": "2026-12-07",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the value-added tax increase will not be implemented by the end of Monday, 7 December 2026, because the Swiss citizens' referendum on restricting fireworks is also accepted.",
+   "due": "2026-12-07",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Myanmar civil war will continue with airstrikes in Shan State, Rakhine State, and Magway Region, resulting in more than 60 deaths by the end of Monday, 7 December 2026.",
+   "due": "2026-12-07",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the United Arab Emirates will increase security measures for their flagged ships in Balhaf.",
+   "due": "2026-12-07",
+   "topic": "conflict",
+   "confidence": "medium"
+  }
+ ]
+}

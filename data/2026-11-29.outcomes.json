@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-29",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 307,
+ "precision": {
+  "model": {
+   "10": 0.2,
+   "50": 0.16,
+   "100": 0.14,
+   "1000": 0.054
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.04,
+   "100": 0.05,
+   "1000": 0.04
+  }
+ },
+ "hits": [
+  "Run Away with Me",
+  "2026–27 Biathlon World Cup",
+  "Survivor Series: WarGames (2026)",
+  "2026 NHK Trophy",
+  "Jess Wilson",
+  "2026 Qatar Grand Prix",
+  "2026 Copa Libertadores final",
+  "2026 Victorian state election",
+  "Clean, Old-Fashioned Hate",
+  "Ben Carroll",
+  "2026–27 CAF Champions League group stage",
+  "Alberto Núñez Feijóo",
+  "Huw Edwards",
+  "Italy Davis Cup team"
+ ]
+}
