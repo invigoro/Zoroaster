@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T00:42:09+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the garment workers' protests in Bangladesh will continue, with around 400 factories remaining closed in Gazipur and Savar by the end of Tuesday, 8 December 2026.",
+   "due": "2026-12-08",
+   "topic": "economy",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Ras Tanura oil refinery in Saudi Arabia's Eastern Province will continue to experience intermittent attacks, with at least one more strike occurring by the end of Tuesday, 8 December 2026, causing minor to moderate damage but not shutting down the facility entirely.",
+   "due": "2026-12-08",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a total of ten cartel members are arrested in these operations.",
+   "due": "2026-12-08",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Blue Nile region will remain under the control of the Sudanese Army, with the Rapid Support Forces continuing to claim control of certain towns but failing to maintain them for more than a day.",
+   "due": "2026-12-08",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that Bolivia will continue to experience nationwide indefinite general strikes, with the participation of several trade unions, and the government will maintain a preventive deployment of its armed forces in key cities.",
+   "due": "2026-12-08",
+   "topic": "politics",
+   "confidence": "medium"
+  }
+ ]
+}
