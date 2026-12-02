@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-01",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 311,
+ "precision": {
+  "model": {
+   "10": 0.1,
+   "50": 0.18,
+   "100": 0.15,
+   "1000": 0.06
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.06,
+   "100": 0.06,
+   "1000": 0.043
+  }
+ },
+ "hits": [
+  "Star Wars: Starfighter",
+  "16th Congress of Deputies",
+  "Jess Wilson",
+  "Alberto Núñez Feijóo",
+  "Hammer",
+  "Thomas Noguchi",
+  "Jamar Cain",
+  "Pompompurin",
+  "Calvin Robinson",
+  "2026 Serbian presidential election",
+  "List of mathematical discoveries made with artificial intelligence",
+  "Paul McGuinness",
+  "Geoff Henke",
+  "Huw Edwards",
+  "Oba Femi"
+ ]
+}

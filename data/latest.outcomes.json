@@ -1,36 +1,36 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 301,
+ "mass_editors": 311,
  "precision": {
   "model": {
    "10": 0.1,
-   "50": 0.14,
+   "50": 0.18,
    "100": 0.15,
-   "1000": 0.047
+   "1000": 0.06
   },
   "edits yesterday": {
-   "10": 0.2,
+   "10": 0.1,
    "50": 0.06,
-   "100": 0.04,
-   "1000": 0.036
+   "100": 0.06,
+   "1000": 0.043
   }
  },
  "hits": [
-  "The Beach Boys",
-  "Huw Edwards",
-  "2027 PDC World Darts Championship",
-  "Alberto Núñez Feijóo",
-  "2026 Serbian presidential election",
-  "2027 UEFA Women's Under-19 Championship qualification",
-  "Tosh Lupoi",
+  "Star Wars: Starfighter",
+  "16th Congress of Deputies",
   "Jess Wilson",
-  "The Hunting Wives",
-  "Asia Cup Rising Stars",
-  "Rin Penrose",
-  "List of television channels in Vietnam",
-  "Ben Carroll",
-  "The Further Mis-Adventures of Cliff Booth",
-  "Spanish Socialist Workers' Party"
+  "Alberto Núñez Feijóo",
+  "Hammer",
+  "Thomas Noguchi",
+  "Jamar Cain",
+  "Pompompurin",
+  "Calvin Robinson",
+  "2026 Serbian presidential election",
+  "List of mathematical discoveries made with artificial intelligence",
+  "Paul McGuinness",
+  "Geoff Henke",
+  "Huw Edwards",
+  "Oba Femi"
  ]
 }
