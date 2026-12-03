@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-02",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 298,
+ "precision": {
+  "model": {
+   "10": 0.4,
+   "50": 0.2,
+   "100": 0.17,
+   "1000": 0.066
+  },
+  "edits yesterday": {
+   "10": 0.3,
+   "50": 0.14,
+   "100": 0.08,
+   "1000": 0.047
+  }
+ },
+ "hits": [
+  "Jose Chameleone",
+  "Michael Caine filmography",
+  "Trinity (2026 TV series)",
+  "Hammer",
+  "Huw Edwards",
+  "Porepunkah police shootings",
+  "Voltron (film)",
+  "2026 Serbian presidential election",
+  "I'm a Celebrity...Get Me Out of Here! (British TV series)",
+  "Star Wars: Starfighter",
+  "Warren Buffett",
+  "Carolyne Roehm",
+  "Cleaner",
+  "Shakira Caine",
+  "John Wayne Airport",
+  "Incognito (TV series)",
+  "Buddhism"
+ ]
+}

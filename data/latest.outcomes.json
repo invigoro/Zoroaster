@@ -1,36 +1,38 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 311,
+ "mass_editors": 298,
  "precision": {
   "model": {
-   "10": 0.1,
-   "50": 0.18,
-   "100": 0.15,
-   "1000": 0.06
+   "10": 0.4,
+   "50": 0.2,
+   "100": 0.17,
+   "1000": 0.066
   },
   "edits yesterday": {
-   "10": 0.1,
-   "50": 0.06,
-   "100": 0.06,
-   "1000": 0.043
+   "10": 0.3,
+   "50": 0.14,
+   "100": 0.08,
+   "1000": 0.047
   }
  },
  "hits": [
-  "Star Wars: Starfighter",
-  "16th Congress of Deputies",
-  "Jess Wilson",
-  "Alberto Núñez Feijóo",
+  "Jose Chameleone",
+  "Michael Caine filmography",
+  "Trinity (2026 TV series)",
   "Hammer",
-  "Thomas Noguchi",
-  "Jamar Cain",
-  "Pompompurin",
-  "Calvin Robinson",
-  "2026 Serbian presidential election",
-  "List of mathematical discoveries made with artificial intelligence",
-  "Paul McGuinness",
-  "Geoff Henke",
   "Huw Edwards",
-  "Oba Femi"
+  "Porepunkah police shootings",
+  "Voltron (film)",
+  "2026 Serbian presidential election",
+  "I'm a Celebrity...Get Me Out of Here! (British TV series)",
+  "Star Wars: Starfighter",
+  "Warren Buffett",
+  "Carolyne Roehm",
+  "Cleaner",
+  "Shakira Caine",
+  "John Wayne Airport",
+  "Incognito (TV series)",
+  "Buddhism"
  ]
 }

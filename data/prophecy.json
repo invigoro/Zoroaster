@@ -1,65 +1,65 @@
 {
- "date": "2026-12-02",
- "generated_at": "2026-12-02T00:42:29+00:00",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T00:41:57+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that the Liberal/National Coalition wins a majority of seats in the Legislative Assembly, forming the new government in Victoria.",
-   "due": "2026-12-02",
+   "text": "I predict that at least ten more cartel members will be arrested in the states of Nayarit, Sinaloa, and Michoacán by the end of Thursday, 10 December 2026.",
+   "due": "2026-12-10",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Russo-Ukrainian war will continue with Russian attacks on civilian targets in various Ukrainian cities, including but not limited to Kharkiv and Kyiv, resulting in at least 6 casualties across multiple incidents.",
+   "due": "2026-12-10",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Strait of Hormuz will see another naval clash between U.S. and Iranian forces, with at least one ship from each side engaging in hostilities.",
+   "due": "2026-12-10",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Victorian Liberal and National parties will join the Victorian Greens to form the opposition in the Victorian Legislative Assembly.",
+   "due": "2026-12-10",
    "topic": "politics",
    "confidence": "high"
   },
   {
-   "text": "I predict that a prominent political party wins the most seats in the union parishads affected by the clashes in areas near Dhaka and other districts in Bangladesh.",
-   "due": "2026-12-09",
+   "text": "I predict that there will be another drone strike in an urban area within the next week, likely in a department adjacent to Valle del Cauca.",
+   "due": "2026-12-10",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Strait of Hormuz will continue to experience naval incidents, with the United States and Iran engaging in further confrontations.",
-   "due": "2026-12-09",
+   "text": "I predict that the Sudanese Army will continue to recapture areas in the Blue Nile region, with at least one more town being taken back by them by the end of Thursday, 10 December 2026.",
+   "due": "2026-12-10",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Liberal–National Coalition will support the Victorian Greens in the Legislative Assembly, forming a minority government.",
-   "due": "2026-12-09",
+   "text": "I predict that a prominent financial institution scandal will lead to at least two more high-profile arrests in Paraguay by the end of Thursday, 10 December 2026, including one from the current government and one from the business sector.",
+   "due": "2026-12-10",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the parliament of Papua New Guinea will continue to reject the ratification of the 2019 independence referendum in Bougainville, with the issue unresolved by the end of Thursday, 10 December 2026, and Bougainville remaining under Papua New Guinea's governance.",
+   "due": "2026-12-10",
    "topic": "politics",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Sudanese Army will continue to regain control over areas in the Blue Nile region, with at least one more town being recaptured by them by the end of Wednesday, 9 December 2026.",
-   "due": "2026-12-09",
-   "topic": "conflict",
-   "confidence": "medium"
+   "text": "I predict that the House Committee on Transportation and Infrastructure will approve the FAA's explanation for the nationwide ground stop, with no significant dissenting votes from committee members.",
+   "due": "2026-12-10",
+   "topic": "science",
+   "confidence": "high"
   },
   {
-   "text": "I predict that the thirty-eighth government of Israel will include a prominent political party, led by a major politician, along with other important politicians, forming a coalition government by the end of Wednesday, 9 December 2026, with key policies focusing on security and economic reforms.",
-   "due": "2026-12-09",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that a major judicial body upholds a prominent political leader's veto, arguing that the bills would infringe on traditional family values and constitutional rights, and a major nation will maintain its strict stance on abortion.",
-   "due": "2026-12-09",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that an important politician from North Korea will meet with an important politician from China in Beijing, and the high-level visit will reportedly focus on promoting economic and trade ties between both countries.",
-   "due": "2026-12-09",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that Bolivia's armed forces will prevent any violence or disruptions during the strike, but there will be protests in several major cities.",
-   "due": "2026-12-09",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that additional border checkpoints will be established along the Estonian-Russian border, with at least one new checkpoint set up in the border region by the end of Wednesday, 9 December 2026.",
-   "due": "2026-12-09",
+   "text": "I predict that the economic and trade agreements between China and North Korea will continue to advance, with a signing ceremony for a new trade agreement held in Beijing by the end of Thursday, 10 December 2026.",
+   "due": "2026-12-10",
    "topic": "politics",
    "confidence": "medium"
   }
