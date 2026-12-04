@@ -1,65 +1,65 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T00:41:57+00:00",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T00:41:11+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that at least ten more cartel members will be arrested in the states of Nayarit, Sinaloa, and Michoacán by the end of Thursday, 10 December 2026.",
-   "due": "2026-12-10",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Russo-Ukrainian war will continue with Russian attacks on civilian targets in various Ukrainian cities, including but not limited to Kharkiv and Kyiv, resulting in at least 6 casualties across multiple incidents.",
-   "due": "2026-12-10",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Strait of Hormuz will see another naval clash between U.S. and Iranian forces, with at least one ship from each side engaging in hostilities.",
-   "due": "2026-12-10",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Victorian Liberal and National parties will join the Victorian Greens to form the opposition in the Victorian Legislative Assembly.",
-   "due": "2026-12-10",
-   "topic": "politics",
+   "text": "I predict that Makkal Kaavalan will be released theatrically on 4 December 2026.",
+   "due": "2026-12-04",
+   "topic": "other",
    "confidence": "high"
   },
   {
-   "text": "I predict that there will be another drone strike in an urban area within the next week, likely in a department adjacent to Valle del Cauca.",
-   "due": "2026-12-10",
+   "text": "I predict that Russian forces will continue to target civilian infrastructure in Kyiv, including critical buildings and public spaces, resulting in at least 50 casualties by the end of Friday, 11 December 2026.",
+   "due": "2026-12-11",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Sudanese Army will continue to recapture areas in the Blue Nile region, with at least one more town being taken back by them by the end of Thursday, 10 December 2026.",
-   "due": "2026-12-10",
+   "text": "I predict that the Mexican drug war will continue with at least five additional cartel members arrested in different states, including Sinaloa, Michoacán, Zacatecas, and Nayarit.",
+   "due": "2026-12-11",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that a prominent financial institution scandal will lead to at least two more high-profile arrests in Paraguay by the end of Thursday, 10 December 2026, including one from the current government and one from the business sector.",
-   "due": "2026-12-10",
+   "text": "I predict that the Khor Maganza area in Ad-Damazin, Blue Nile will remain under the control of the Sudanese Army, while the Rapid Support Forces will control the town they seized.",
+   "due": "2026-12-11",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that there will be at least one more bombing targeting media outlets in Colombia, possibly in Cali or Ábrego.",
+   "due": "2026-12-11",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the state legislature of a populous northern Indian state ratifies the bill first.",
+   "due": "2026-12-11",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that Bougainville will enter into a 15-year self-government period under the leadership of an important politician from Papua New Guinea.",
+   "due": "2026-12-11",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the investigation into the 2026 Ocean County shootings will continue, with forensic experts examining the scene in Stafford and Barnegat townships, New Jersey, United States.",
+   "due": "2026-12-11",
    "topic": "crime",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the parliament of Papua New Guinea will continue to reject the ratification of the 2019 independence referendum in Bougainville, with the issue unresolved by the end of Thursday, 10 December 2026, and Bougainville remaining under Papua New Guinea's governance.",
-   "due": "2026-12-10",
-   "topic": "politics",
+   "text": "I predict that the government of Nepal will allow around 3,915 families to claim compensation by the end of Friday, 11 December 2026.",
+   "due": "2026-12-11",
+   "topic": "disaster",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the House Committee on Transportation and Infrastructure will approve the FAA's explanation for the nationwide ground stop, with no significant dissenting votes from committee members.",
-   "due": "2026-12-10",
-   "topic": "science",
-   "confidence": "high"
-  },
-  {
-   "text": "I predict that the economic and trade agreements between China and North Korea will continue to advance, with a signing ceremony for a new trade agreement held in Beijing by the end of Thursday, 10 December 2026.",
-   "due": "2026-12-10",
+   "text": "I predict that the agreement between Denmark and France for Denmark to join France's nuclear deterrence force will be ratified by a majority vote in both countries by the end of Friday, 11 December 2026, with Denmark being the first to ratify it.",
+   "due": "2026-12-11",
    "topic": "politics",
    "confidence": "medium"
   }

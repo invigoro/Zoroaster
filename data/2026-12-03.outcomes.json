@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-03",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 260,
+ "precision": {
+  "model": {
+   "10": 0.2,
+   "50": 0.2,
+   "100": 0.21,
+   "1000": 0.063
+  },
+  "edits yesterday": {
+   "10": 0.2,
+   "50": 0.08,
+   "100": 0.09,
+   "1000": 0.047
+  }
+ },
+ "hits": [
+  "Michael Caine filmography",
+  "Violent Night 2",
+  "Chilean cruiser Esmeralda (1883)",
+  "Trinity (2026 TV series)",
+  "Ghost Ship warehouse fire",
+  "Development of Grand Theft Auto VI",
+  "Rayman Legends Retold",
+  "The Man with the Bag (film)",
+  "ACC–SEC Challenge",
+  "2026 Serbian presidential election",
+  "Hammer",
+  "List of nearest known black holes",
+  "I'm a Celebrity...Get Me Out of Here! (British TV series)",
+  "Brian Madjo",
+  "Chi McBride",
+  "Kamille (musician)",
+  "Berkshire Hathaway",
+  "Murder of Steven Bauer",
+  "Acerinox accident",
+  "Influencer",
+  "The Fox (What Does the Fox Say?)"
+ ]
+}
