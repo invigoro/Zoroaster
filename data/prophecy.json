@@ -1,65 +1,65 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T00:41:11+00:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T00:41:47+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that Makkal Kaavalan will be released theatrically on 4 December 2026.",
-   "due": "2026-12-04",
+   "text": "I predict that SpiceJet will resume its scheduled operations on 11 December 2026.",
+   "due": "2026-12-11",
    "topic": "other",
-   "confidence": "high"
+   "confidence": "medium"
   },
   {
-   "text": "I predict that Russian forces will continue to target civilian infrastructure in Kyiv, including critical buildings and public spaces, resulting in at least 50 casualties by the end of Friday, 11 December 2026.",
-   "due": "2026-12-11",
+   "text": "I predict that the Strait of Hormuz will see at least two Houthi missiles intercepted by Saudi defenses by the end of Saturday, 12 December 2026.",
+   "due": "2026-12-12",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Mexican drug war will continue with at least five additional cartel members arrested in different states, including Sinaloa, Michoacán, Zacatecas, and Nayarit.",
-   "due": "2026-12-11",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Khor Maganza area in Ad-Damazin, Blue Nile will remain under the control of the Sudanese Army, while the Rapid Support Forces will control the town they seized.",
-   "due": "2026-12-11",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that there will be at least one more bombing targeting media outlets in Colombia, possibly in Cali or Ábrego.",
-   "due": "2026-12-11",
+   "text": "I predict that Russian forces will launch another drone attack on Kyiv, Ukraine, killing at least ten people and wounding 50 others.",
+   "due": "2026-12-12",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
    "text": "I predict that the state legislature of a populous northern Indian state ratifies the bill first.",
-   "due": "2026-12-11",
+   "due": "2026-12-12",
    "topic": "politics",
    "confidence": "medium"
   },
   {
-   "text": "I predict that Bougainville will enter into a 15-year self-government period under the leadership of an important politician from Papua New Guinea.",
-   "due": "2026-12-11",
-   "topic": "politics",
+   "text": "I predict that the clashes in the Papua region of Indonesia result in at least 69 people injured by the end of Saturday, 12 December 2026.",
+   "due": "2026-12-12",
+   "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the investigation into the 2026 Ocean County shootings will continue, with forensic experts examining the scene in Stafford and Barnegat townships, New Jersey, United States.",
-   "due": "2026-12-11",
+   "text": "I predict that two additional charges are brought against high-ranking officials related to the drone incursions by the end of Saturday, 12 December 2026, involving South Korea and North Korea.",
+   "due": "2026-12-12",
    "topic": "crime",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the government of Nepal will allow around 3,915 families to claim compensation by the end of Friday, 11 December 2026.",
-   "due": "2026-12-11",
-   "topic": "disaster",
+   "text": "I predict that the corruption crackdown will continue in a state, with at least two additional prominent municipal officials being arrested in municipalities not yet mentioned.",
+   "due": "2026-12-12",
+   "topic": "crime",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the agreement between Denmark and France for Denmark to join France's nuclear deterrence force will be ratified by a majority vote in both countries by the end of Friday, 11 December 2026, with Denmark being the first to ratify it.",
-   "due": "2026-12-11",
+   "text": "I predict that the agreement between Denmark and France will be ratified by Denmark's parliament by the end of Saturday, 12 December 2026, with a majority vote.",
+   "due": "2026-12-12",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Senate will accept the bill and proceed to form the joint committee with Haiti, with the committee being established by the end of Saturday, 12 December 2026, involving representatives from both France and Haiti.",
+   "due": "2026-12-12",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that Germany will increase its military spending and will continue to summon Russian ambassadors to protest against further attacks on its diplomatic missions.",
+   "due": "2026-12-12",
    "topic": "politics",
    "confidence": "medium"
   }

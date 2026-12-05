@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-04",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 292,
+ "precision": {
+  "model": {
+   "10": 0.4,
+   "50": 0.3,
+   "100": 0.17,
+   "1000": 0.061
+  },
+  "edits yesterday": {
+   "10": 0.2,
+   "50": 0.1,
+   "100": 0.08,
+   "1000": 0.044
+  }
+ },
+ "hits": [
+  "Stephen Gillett",
+  "Michael Caine filmography",
+  "Aravel Group",
+  "Violent Night 2",
+  "Makkal Kaavalan",
+  "Miss Universe 2027",
+  "Development of Grand Theft Auto VI",
+  "Wallis Annenberg Wildlife Crossing",
+  "New Hampshire House of Representatives",
+  "Hammer",
+  "304 (number)",
+  "Tokyo Toni",
+  "Post-quantum cryptography",
+  "Panchayat (TV series)",
+  "The Look at My Life Tour",
+  "I'm a Celebrity...Get Me Out of Here! (British TV series)",
+  "Eetha"
+ ]
+}

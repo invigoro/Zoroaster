@@ -1,42 +1,38 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 260,
+ "mass_editors": 292,
  "precision": {
   "model": {
-   "10": 0.2,
-   "50": 0.2,
-   "100": 0.21,
-   "1000": 0.063
+   "10": 0.4,
+   "50": 0.3,
+   "100": 0.17,
+   "1000": 0.061
   },
   "edits yesterday": {
    "10": 0.2,
-   "50": 0.08,
-   "100": 0.09,
-   "1000": 0.047
+   "50": 0.1,
+   "100": 0.08,
+   "1000": 0.044
   }
  },
  "hits": [
+  "Stephen Gillett",
   "Michael Caine filmography",
+  "Aravel Group",
   "Violent Night 2",
-  "Chilean cruiser Esmeralda (1883)",
-  "Trinity (2026 TV series)",
-  "Ghost Ship warehouse fire",
+  "Makkal Kaavalan",
+  "Miss Universe 2027",
   "Development of Grand Theft Auto VI",
-  "Rayman Legends Retold",
-  "The Man with the Bag (film)",
-  "ACC–SEC Challenge",
-  "2026 Serbian presidential election",
+  "Wallis Annenberg Wildlife Crossing",
+  "New Hampshire House of Representatives",
   "Hammer",
-  "List of nearest known black holes",
+  "304 (number)",
+  "Tokyo Toni",
+  "Post-quantum cryptography",
+  "Panchayat (TV series)",
+  "The Look at My Life Tour",
   "I'm a Celebrity...Get Me Out of Here! (British TV series)",
-  "Brian Madjo",
-  "Chi McBride",
-  "Kamille (musician)",
-  "Berkshire Hathaway",
-  "Murder of Steven Bauer",
-  "Acerinox accident",
-  "Influencer",
-  "The Fox (What Does the Fox Say?)"
+  "Eetha"
  ]
 }
