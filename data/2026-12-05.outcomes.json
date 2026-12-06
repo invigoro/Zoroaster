@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-05",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 287,
+ "precision": {
+  "model": {
+   "10": 0.4,
+   "50": 0.22,
+   "100": 0.19,
+   "1000": 0.058
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.08,
+   "100": 0.08,
+   "1000": 0.042
+  }
+ },
+ "hits": [
+  "2026 NCAA Division I women's volleyball tournament",
+  "Eetha",
+  "2026–27 FIS Cross-Country World Cup",
+  "Maatrubhumi: May War Rest in Peace",
+  "2026 Abu Dhabi Grand Prix",
+  "Jo Bachay Hain Sang Samait Lo",
+  "2026 European Women's Handball Championship",
+  "Spider-Man: Beyond the Spider-Verse",
+  "Kerwhizz",
+  "Violent Night 2",
+  "Tarbosaurus",
+  "John Bolton",
+  "Dispatch (video game)",
+  "Nitrous (album)",
+  "Elisabeth Thand Ringqvist",
+  "2027–28 Major League Soccer season",
+  "Worst Man in America",
+  "The Late Late Toy Show",
+  "Luke Campbell"
+ ]
+}

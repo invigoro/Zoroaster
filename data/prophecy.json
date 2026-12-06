@@ -1,66 +1,60 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T00:41:47+00:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T00:41:12+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that SpiceJet will resume its scheduled operations on 11 December 2026.",
-   "due": "2026-12-11",
-   "topic": "other",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Strait of Hormuz will see at least two Houthi missiles intercepted by Saudi defenses by the end of Saturday, 12 December 2026.",
-   "due": "2026-12-12",
+   "text": "I predict that the Gaza Strip will face further Israeli strikes, with at least two locations targeted.",
+   "due": "2026-12-13",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that Russian forces will launch another drone attack on Kyiv, Ukraine, killing at least ten people and wounding 50 others.",
-   "due": "2026-12-12",
+   "text": "I predict that the clashes in the Papua region of Indonesia continue, with at least one more location in the province reporting incidents by the end of Sunday, 13 December 2026.",
+   "due": "2026-12-13",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the state legislature of a populous northern Indian state ratifies the bill first.",
-   "due": "2026-12-12",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the clashes in the Papua region of Indonesia result in at least 69 people injured by the end of Saturday, 12 December 2026.",
-   "due": "2026-12-12",
+   "text": "I predict that the execution of Nidal Hasan does not bring satisfaction to the majority of the families and the community affected by the shooting, with some expressing disappointment or anger.",
+   "due": "2026-12-13",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that two additional charges are brought against high-ranking officials related to the drone incursions by the end of Saturday, 12 December 2026, involving South Korea and North Korea.",
-   "due": "2026-12-12",
+   "text": "I predict that two additional charges are brought against other officials related to the drone incursions by the end of Sunday, 13 December 2026, involving South Korea.",
+   "due": "2026-12-13",
    "topic": "crime",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the corruption crackdown will continue in a state, with at least two additional prominent municipal officials being arrested in municipalities not yet mentioned.",
-   "due": "2026-12-12",
-   "topic": "crime",
+   "text": "I predict that additional military aircraft from the United States will be deployed to monitor potential future incursions into Cuban airspace.",
+   "due": "2026-12-13",
+   "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the agreement between Denmark and France will be ratified by Denmark's parliament by the end of Saturday, 12 December 2026, with a majority vote.",
-   "due": "2026-12-12",
-   "topic": "politics",
+   "text": "I predict that the Balochistan insurgency will continue with another attack in the same region, possibly involving the same type of weapon as the last one, by the end of Sunday, 13 December 2026.",
+   "due": "2026-12-13",
+   "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Senate will accept the bill and proceed to form the joint committee with Haiti, with the committee being established by the end of Saturday, 12 December 2026, involving representatives from both France and Haiti.",
-   "due": "2026-12-12",
-   "topic": "politics",
+   "text": "I predict that the Chittagong Hill Tracts conflict will see another ambush in the Bandarban area, resulting in at least one military casualty and one civilian hostage.",
+   "due": "2026-12-13",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Sydney Sixers win the 2026–27 Women's Big Bash League final by 1 wicket.",
+   "due": "2026-12-06",
+   "topic": "sport",
    "confidence": "high"
   },
   {
-   "text": "I predict that Germany will increase its military spending and will continue to summon Russian ambassadors to protest against further attacks on its diplomatic missions.",
-   "due": "2026-12-12",
-   "topic": "politics",
+   "text": "I predict that the Georgia Bulldogs will win the 2026–27 College Football Playoff and become the national champions.",
+   "due": "2026-12-06",
+   "topic": "sport",
    "confidence": "medium"
   }
  ]
