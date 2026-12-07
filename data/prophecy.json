@@ -1,59 +1,29 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06T00:41:12+00:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T00:40:58+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that the Gaza Strip will face further Israeli strikes, with at least two locations targeted.",
-   "due": "2026-12-13",
+   "text": "I predict that the Sudanese Army and the Rapid Support Forces continue their conflict in the Blue Nile region, with at least one more air defense system destroyed and one more town captured by either side by the end of Monday, 14 December 2026.",
+   "due": "2026-12-14",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the clashes in the Papua region of Indonesia continue, with at least one more location in the province reporting incidents by the end of Sunday, 13 December 2026.",
-   "due": "2026-12-13",
+   "text": "I predict that the conflict in Gaza will continue with another Israeli airstrike killing at least six Palestinians and injuring nine others in Gaza City by the end of Monday, 14 December 2026.",
+   "due": "2026-12-14",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the execution of Nidal Hasan does not bring satisfaction to the majority of the families and the community affected by the shooting, with some expressing disappointment or anger.",
-   "due": "2026-12-13",
+   "text": "I predict that the government of Pakistan will respond with military action in Balochistan, and there will be at least one more attack by the Baloch Liberation Front in a different mine in Balochistan by the end of Monday, 14 December 2026.",
+   "due": "2026-12-14",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that two additional charges are brought against other officials related to the drone incursions by the end of Sunday, 13 December 2026, involving South Korea.",
-   "due": "2026-12-13",
-   "topic": "crime",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that additional military aircraft from the United States will be deployed to monitor potential future incursions into Cuban airspace.",
-   "due": "2026-12-13",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Balochistan insurgency will continue with another attack in the same region, possibly involving the same type of weapon as the last one, by the end of Sunday, 13 December 2026.",
-   "due": "2026-12-13",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Chittagong Hill Tracts conflict will see another ambush in the Bandarban area, resulting in at least one military casualty and one civilian hostage.",
-   "due": "2026-12-13",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Sydney Sixers win the 2026–27 Women's Big Bash League final by 1 wicket.",
-   "due": "2026-12-06",
-   "topic": "sport",
-   "confidence": "high"
-  },
-  {
-   "text": "I predict that the Georgia Bulldogs will win the 2026–27 College Football Playoff and become the national champions.",
-   "due": "2026-12-06",
+   "text": "I predict that the University of Alabama Crimson Tide wins the 2026 College Football Playoff National Championship.",
+   "due": "2026-12-12",
    "topic": "sport",
    "confidence": "medium"
   }

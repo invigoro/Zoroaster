@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T00:40:58+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Sudanese Army and the Rapid Support Forces continue their conflict in the Blue Nile region, with at least one more air defense system destroyed and one more town captured by either side by the end of Monday, 14 December 2026.",
+   "due": "2026-12-14",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the conflict in Gaza will continue with another Israeli airstrike killing at least six Palestinians and injuring nine others in Gaza City by the end of Monday, 14 December 2026.",
+   "due": "2026-12-14",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the government of Pakistan will respond with military action in Balochistan, and there will be at least one more attack by the Baloch Liberation Front in a different mine in Balochistan by the end of Monday, 14 December 2026.",
+   "due": "2026-12-14",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the University of Alabama Crimson Tide wins the 2026 College Football Playoff National Championship.",
+   "due": "2026-12-12",
+   "topic": "sport",
+   "confidence": "medium"
+  }
+ ]
+}

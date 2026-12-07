@@ -1,40 +1,45 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 287,
+ "mass_editors": 298,
  "precision": {
   "model": {
-   "10": 0.4,
+   "10": 0.2,
    "50": 0.22,
-   "100": 0.19,
-   "1000": 0.058
+   "100": 0.24,
+   "1000": 0.077
   },
   "edits yesterday": {
-   "10": 0.1,
-   "50": 0.08,
-   "100": 0.08,
-   "1000": 0.042
+   "10": 0.2,
+   "50": 0.1,
+   "100": 0.11,
+   "1000": 0.046
   }
  },
  "hits": [
-  "2026 NCAA Division I women's volleyball tournament",
-  "Eetha",
-  "2026–27 FIS Cross-Country World Cup",
-  "Maatrubhumi: May War Rest in Peace",
+  "2026 Gambian presidential election",
+  "San Bernardino National Forest",
   "2026 Abu Dhabi Grand Prix",
-  "Jo Bachay Hain Sang Samait Lo",
-  "2026 European Women's Handball Championship",
-  "Spider-Man: Beyond the Spider-Verse",
-  "Kerwhizz",
-  "Violent Night 2",
-  "Tarbosaurus",
-  "John Bolton",
-  "Dispatch (video game)",
-  "Nitrous (album)",
-  "Elisabeth Thand Ringqvist",
-  "2027–28 Major League Soccer season",
-  "Worst Man in America",
-  "The Late Late Toy Show",
-  "Luke Campbell"
+  "Eetha",
+  "Maatrubhumi: May War Rest in Peace",
+  "Mike Waltz",
+  "2026–27 Biathlon World Cup",
+  "Behemoth!",
+  "2026 Formula 2 Championship",
+  "2026–27 FIS Ski Jumping World Cup",
+  "2009 Fort Hood shooting",
+  "SEC Championship Game",
+  "Talk (musician)",
+  "Win Variation",
+  "Caolan Robertson",
+  "December 2026 North American storm complex",
+  "2026 NCAA Division I FBS football season",
+  "Lottery ticket hypothesis",
+  "2026–27 College Football Playoff",
+  "Johnson Wen",
+  "2026 Cricket World Cup Qualifier Play-off",
+  "FIFA Women's World Cup records and statistics",
+  "Marlyne Barrett",
+  "Bigg Boss Bangla season 3"
  ]
 }
