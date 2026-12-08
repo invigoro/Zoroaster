@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T00:46:22+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Republican Turkish Party will approach the National Unity Party for coalition talks, but they fail to reach an agreement by the end of Tuesday, 15 December 2026.",
+   "due": "2026-12-15",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Southern Syria conflict will continue with Israeli airstrikes in southern Syria, targeting militant positions and infrastructure, and causing civilian casualties.",
+   "due": "2026-12-15",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the United Democratic Party and UNITE will file legal challenges against the election outcome in the High Court of The Gambia.",
+   "due": "2026-12-15",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the 2026 El Niño event (disaster) will continue to affect Ecuador, particularly the provinces of Santo Domingo de los Tsáchilas and possibly neighboring provinces, with at least five more children being killed in landslides caused by heavy rains by the end of Tuesday, 15 December 2026.",
+   "due": "2026-12-15",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that an Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport again, possibly in another city controlled by opposing forces by the end of Tuesday, 15 December 2026.",
+   "due": "2026-12-15",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that there will be at least one public inquiry into the government's response to the Ebola outbreak in Nigeria, focusing on the evacuation process and the handling of the single confirmed case.",
+   "due": "2026-12-15",
+   "topic": "health",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that Bolivian courts rule on the extradition request for a prominent political figure, and Brazil does not appeal the decision.",
+   "due": "2026-12-15",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the North American storm complex will continue to affect the southeastern United States, with heavy rainfall and flooding in Siloam Springs, Arkansas, by the end of Tuesday, 15 December 2026.",
+   "due": "2026-12-15",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the herder-farmer conflict in Nigeria will continue, with at least 72 more people killed and over 1,000 additional homes destroyed in Plateau State.",
+   "due": "2026-12-15",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the United States will identify and strike at least one additional target during Operation Southern Spear.",
+   "due": "2026-12-15",
+   "topic": "conflict",
+   "confidence": "medium"
+  }
+ ]
+}

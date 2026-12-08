@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-07",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 309,
+ "precision": {
+  "model": {
+   "10": 0.2,
+   "50": 0.16,
+   "100": 0.14,
+   "1000": 0.05
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.06,
+   "100": 0.05,
+   "1000": 0.035
+  }
+ },
+ "hits": [
+  "Eetha",
+  "Kevin Godley",
+  "Junlper",
+  "Crossroads Square",
+  "Caolan Robertson",
+  "2027 Formula 2 Championship",
+  "2026 European Women's Handball Championship",
+  "Jeanne Pruett",
+  "New York Botanical Garden",
+  "Apriel Smith",
+  "Behemoth!",
+  "La Monte Young",
+  "Marlyne Barrett",
+  "2026 Northern Cypriot parliamentary election"
+ ]
+}
