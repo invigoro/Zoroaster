@@ -1,37 +1,35 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 291,
+ "mass_editors": 282,
  "precision": {
   "model": {
-   "10": 0.5,
-   "50": 0.24,
-   "100": 0.16,
-   "1000": 0.059
+   "10": 0.0,
+   "50": 0.18,
+   "100": 0.14,
+   "1000": 0.048
   },
   "edits yesterday": {
-   "10": 0.1,
-   "50": 0.06,
-   "100": 0.06,
-   "1000": 0.044
+   "10": 0.0,
+   "50": 0.18,
+   "100": 0.11,
+   "1000": 0.037
   }
  },
  "hits": [
-  "Eetha",
-  "2026 European Women's Handball Championship",
-  "Behemoth!",
-  "Emmanuel Clase",
-  "Franco Freda",
-  "2026 Men's World Floorball Championships",
-  "Jeanne Pruett",
+  "Sonic the Hedgehog 4 (film)",
+  "Alexandria Ocasio-Cortez",
+  "Jimmy Wong",
   "Godzilla x Kong: Supernova",
-  "2026 East Asia Baseball Cup",
-  "Nancy Grace Roman Space Telescope",
-  "The Simpsons vs. The Future: The Movie",
+  "Minister of Finance (New Zealand)",
+  "The Gallerist (film)",
+  "2026 Men's World Floorball Championships",
   "List of tropical cyclones near the Equator",
-  "Sports governing body",
-  "Wentworth: Halfway Home",
-  "Thando Mngomeni",
-  "Apriel Smith"
+  "2027 AFC U-20 Asian Cup",
+  "NewJeans",
+  "Chantal Soucy",
+  "Mike Mohring (politician)",
+  "Frank Miller",
+  "Jennifer Carroll MacNeill"
  ]
 }

@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-09",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 282,
+ "precision": {
+  "model": {
+   "10": 0.0,
+   "50": 0.18,
+   "100": 0.14,
+   "1000": 0.048
+  },
+  "edits yesterday": {
+   "10": 0.0,
+   "50": 0.18,
+   "100": 0.11,
+   "1000": 0.037
+  }
+ },
+ "hits": [
+  "Sonic the Hedgehog 4 (film)",
+  "Alexandria Ocasio-Cortez",
+  "Jimmy Wong",
+  "Godzilla x Kong: Supernova",
+  "Minister of Finance (New Zealand)",
+  "The Gallerist (film)",
+  "2026 Men's World Floorball Championships",
+  "List of tropical cyclones near the Equator",
+  "2027 AFC U-20 Asian Cup",
+  "NewJeans",
+  "Chantal Soucy",
+  "Mike Mohring (politician)",
+  "Frank Miller",
+  "Jennifer Carroll MacNeill"
+ ]
+}
