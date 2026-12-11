@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T00:44:38+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that a prominent politician will be confirmed as the new member of the governing body by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that clashes will continue in Jamalpur, Bangladesh, involving prominent politicians and local groups.",
+   "due": "2026-12-18",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the violent storms cause additional power outages in Asunción and Paraguay, affecting thousands of households by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the evacuation from affected areas in Papua, Indonesia, will continue, with more than 5,100 people evacuated by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a major bank will be targeted next, experiencing a four-hour downtime.",
+   "due": "2026-12-18",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the acquisition of Modexus Solutions by Samsung Electronics will face regulatory challenges requiring approval from South Korean authorities, with the process taking approximately two months.",
+   "due": "2026-12-18",
+   "topic": "economy",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the appellate court will uphold the arrest order for the accused, including a prominent politician, a family member of a politician, and a former government official, and they will remain in custody until their appeals process is completed.",
+   "due": "2026-12-18",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that an arson attack on a prominent political party headquarters in Rosario, Argentina, will lead to increased security measures at political party offices across the country, particularly in urban areas with significant party presence.",
+   "due": "2026-12-18",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the ban on Eritrean nationals entering the UK will be upheld by the courts, with the decision being based on national security concerns.",
+   "due": "2026-12-18",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Gaza humanitarian crisis continues with at least one additional life saved and 40 more people rescued by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
+   "topic": "disaster",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,35 +1,37 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 282,
+ "mass_editors": 261,
  "precision": {
   "model": {
-   "10": 0.0,
-   "50": 0.18,
-   "100": 0.14,
-   "1000": 0.048
+   "10": 0.3,
+   "50": 0.22,
+   "100": 0.16,
+   "1000": 0.054
   },
   "edits yesterday": {
-   "10": 0.0,
-   "50": 0.18,
-   "100": 0.11,
-   "1000": 0.037
+   "10": 0.3,
+   "50": 0.1,
+   "100": 0.07,
+   "1000": 0.043
   }
  },
  "hits": [
+  "Jake Dickert",
+  "Vevo",
+  "Revenge dress",
+  "Jack Clayton (cricketer)",
+  "B. S. Saroja",
+  "Adama Barrow",
   "Sonic the Hedgehog 4 (film)",
-  "Alexandria Ocasio-Cortez",
-  "Jimmy Wong",
-  "Godzilla x Kong: Supernova",
-  "Minister of Finance (New Zealand)",
-  "The Gallerist (film)",
-  "2026 Men's World Floorball Championships",
-  "List of tropical cyclones near the Equator",
-  "2027 AFC U-20 Asian Cup",
-  "NewJeans",
-  "Chantal Soucy",
-  "Mike Mohring (politician)",
-  "Frank Miller",
-  "Jennifer Carroll MacNeill"
+  "Nicky Hilton",
+  "Ginette Kolinka",
+  "The Land of Nod (film)",
+  "Sports governing body",
+  "Peter Young (artist)",
+  "Sonic the Hedgehog (film series)",
+  "Hal Barwood",
+  "Dune: Part Three",
+  "John Magee (bishop)"
  ]
 }

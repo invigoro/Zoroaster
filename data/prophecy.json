@@ -1,66 +1,66 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T00:42:48+00:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T00:44:38+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that widespread power outages occur in Asunción and extend to surrounding areas, lasting for at least three days by the end of Thursday, 17 December 2026.",
-   "due": "2026-12-17",
+   "text": "I predict that a prominent politician will be confirmed as the new member of the governing body by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that clashes will continue in Jamalpur, Bangladesh, involving prominent politicians and local groups.",
+   "due": "2026-12-18",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the violent storms cause additional power outages in Asunción and Paraguay, affecting thousands of households by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
    "topic": "disaster",
    "confidence": "medium"
   },
   {
-   "text": "I predict that clashes break out in Faridpur District, Bangladesh, resulting in at least 20 injuries and several detentions.",
-   "due": "2026-12-17",
+   "text": "I predict that the evacuation from affected areas in Papua, Indonesia, will continue, with more than 5,100 people evacuated by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the evacuation from affected areas in Papua will continue, with more than 5,100 people evacuated by the end of Thursday, 17 December 2026.",
-   "due": "2026-12-17",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that students at Amirkabir University of Technology in Tehran continue their protests during similar visits by government officials, with at least one more protest occurring by the end of Thursday, 17 December 2026.",
-   "due": "2026-12-17",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the number of arrested workers and trade union leaders in Bangladesh increases to over 30 by the end of Thursday, 17 December 2026.",
-   "due": "2026-12-17",
-   "topic": "economy",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the acquisition of Modexus Solutions by Samsung Electronics will proceed without any legal challenges or modifications, but a minor adjustment to the deal terms will be made to accommodate antitrust concerns in South Korea.",
-   "due": "2026-12-17",
-   "topic": "economy",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that an arson attack on a prominent political party headquarters in Rosario, Argentina, will continue to be investigated, with at least two suspects identified and arrested by the end of Thursday, 17 December 2026, though the motive remains unclear.",
-   "due": "2026-12-17",
+   "text": "I predict that a major bank will be targeted next, experiencing a four-hour downtime.",
+   "due": "2026-12-18",
    "topic": "crime",
    "confidence": "medium"
   },
   {
-   "text": "I predict that more Palestinian legislators will be arrested by Israeli forces in the West Bank, including at least one more arrest by the end of Thursday, 17 December 2026.",
-   "due": "2026-12-17",
+   "text": "I predict that the acquisition of Modexus Solutions by Samsung Electronics will face regulatory challenges requiring approval from South Korean authorities, with the process taking approximately two months.",
+   "due": "2026-12-18",
+   "topic": "economy",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the appellate court will uphold the arrest order for the accused, including a prominent politician, a family member of a politician, and a former government official, and they will remain in custody until their appeals process is completed.",
+   "due": "2026-12-18",
    "topic": "crime",
    "confidence": "medium"
   },
   {
-   "text": "I predict that over 350 Nepali workers will continue to protest at the same electrical appliances factory in Ankara, Turkey, leading to increased media coverage and a mild government response, including a meeting between the factory owner and labor officials.",
-   "due": "2026-12-17",
+   "text": "I predict that an arson attack on a prominent political party headquarters in Rosario, Argentina, will lead to increased security measures at political party offices across the country, particularly in urban areas with significant party presence.",
+   "due": "2026-12-18",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the ban on Eritrean nationals entering the UK will be upheld by the courts, with the decision being based on national security concerns.",
+   "due": "2026-12-18",
    "topic": "politics",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Philippines will win the gold medal, South Korea will win the silver medal, and Japan will win the bronze medal.",
-   "due": "2026-12-13",
-   "topic": "sport",
+   "text": "I predict that the Gaza humanitarian crisis continues with at least one additional life saved and 40 more people rescued by the end of Friday, 18 December 2026.",
+   "due": "2026-12-18",
+   "topic": "disaster",
    "confidence": "medium"
   }
  ]
