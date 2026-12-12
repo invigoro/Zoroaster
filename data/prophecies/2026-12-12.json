@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T00:43:39+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that a Russian strike will occur in Zaporizhzhia, Ukraine, killing at least 20 people.",
+   "due": "2026-12-19",
+   "topic": "other",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that clashes will continue in various parts of Bangladesh, particularly in areas like Sher-e-Bangla Nagar, Faridpur District, Jamalpur, Sylhet District, Kanaighat Upazila, and Ishwardi Upazila, with police using force to disperse protesters.",
+   "due": "2026-12-19",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the investigation into the 2026 shooting incident involving prominent actors will continue, with law enforcement interviewing local community leaders and gathering evidence from surveillance footage.",
+   "due": "2026-12-19",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the ban on Eritrean nationals entering the UK will be upheld, affecting Eritreans who have been denied asylum.",
+   "due": "2026-12-19",
+   "topic": "politics",
+   "confidence": "medium"
+  }
+ ]
+}

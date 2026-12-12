@@ -1,37 +1,47 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 261,
+ "mass_editors": 263,
  "precision": {
   "model": {
-   "10": 0.3,
-   "50": 0.22,
-   "100": 0.16,
-   "1000": 0.054
+   "10": 0.4,
+   "50": 0.34,
+   "100": 0.26,
+   "1000": 0.063
   },
   "edits yesterday": {
-   "10": 0.3,
-   "50": 0.1,
-   "100": 0.07,
-   "1000": 0.043
+   "10": 0.1,
+   "50": 0.16,
+   "100": 0.14,
+   "1000": 0.05
   }
  },
  "hits": [
-  "Jake Dickert",
-  "Vevo",
-  "Revenge dress",
-  "Jack Clayton (cricketer)",
-  "B. S. Saroja",
-  "Adama Barrow",
-  "Sonic the Hedgehog 4 (film)",
   "Nicky Hilton",
+  "Jake Dickert",
+  "Spaceballs: The New One",
+  "Willie Crain Jr.",
+  "Deaths in November 2026",
+  "Javokhir Sindarov",
   "Ginette Kolinka",
-  "The Land of Nod (film)",
-  "Sports governing body",
-  "Peter Young (artist)",
+  "Liran Avishar Ben-Horin",
+  "2001 Mars Odyssey",
+  "Hana Bath",
+  "Stop Asian Hate",
   "Sonic the Hedgehog (film series)",
-  "Hal Barwood",
-  "Dune: Part Three",
-  "John Magee (bishop)"
+  "Killing of Jordan Neely",
+  "Sarah Chihaya",
+  "Corey Rocchiccioli",
+  "Yair Lapid",
+  "Don McLean",
+  "The Murder of JonBenét Ramsey",
+  "Gadi Eisenkot",
+  "M110 Semi-Automatic Sniper System",
+  "Melissa Lucio",
+  "New Zealand cricket team in Australia in 2026–27",
+  "The Romantic Tour",
+  "Benjamin Netanyahu",
+  "List of Koffee with Karan episodes",
+  "Tyson Fury vs. Anthony Joshua"
  ]
 }

@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-11",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 263,
+ "precision": {
+  "model": {
+   "10": 0.4,
+   "50": 0.34,
+   "100": 0.26,
+   "1000": 0.063
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.16,
+   "100": 0.14,
+   "1000": 0.05
+  }
+ },
+ "hits": [
+  "Nicky Hilton",
+  "Jake Dickert",
+  "Spaceballs: The New One",
+  "Willie Crain Jr.",
+  "Deaths in November 2026",
+  "Javokhir Sindarov",
+  "Ginette Kolinka",
+  "Liran Avishar Ben-Horin",
+  "2001 Mars Odyssey",
+  "Hana Bath",
+  "Stop Asian Hate",
+  "Sonic the Hedgehog (film series)",
+  "Killing of Jordan Neely",
+  "Sarah Chihaya",
+  "Corey Rocchiccioli",
+  "Yair Lapid",
+  "Don McLean",
+  "The Murder of JonBenét Ramsey",
+  "Gadi Eisenkot",
+  "M110 Semi-Automatic Sniper System",
+  "Melissa Lucio",
+  "New Zealand cricket team in Australia in 2026–27",
+  "The Romantic Tour",
+  "Benjamin Netanyahu",
+  "List of Koffee with Karan episodes",
+  "Tyson Fury vs. Anthony Joshua"
+ ]
+}
