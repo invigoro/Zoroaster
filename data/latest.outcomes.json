@@ -1,47 +1,37 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 263,
+ "mass_editors": 299,
  "precision": {
   "model": {
-   "10": 0.4,
-   "50": 0.34,
-   "100": 0.26,
-   "1000": 0.063
+   "10": 0.1,
+   "50": 0.22,
+   "100": 0.16,
+   "1000": 0.061
   },
   "edits yesterday": {
-   "10": 0.1,
-   "50": 0.16,
-   "100": 0.14,
-   "1000": 0.05
+   "10": 0.0,
+   "50": 0.18,
+   "100": 0.11,
+   "1000": 0.056
   }
  },
  "hits": [
-  "Nicky Hilton",
+  "Naomi Whitehead",
+  "2027 PDC World Darts Championship",
+  "Ethel Caterham",
+  "Dan Meuser",
   "Jake Dickert",
-  "Spaceballs: The New One",
-  "Willie Crain Jr.",
-  "Deaths in November 2026",
-  "Javokhir Sindarov",
-  "Ginette Kolinka",
-  "Liran Avishar Ben-Horin",
-  "2001 Mars Odyssey",
-  "Hana Bath",
-  "Stop Asian Hate",
-  "Sonic the Hedgehog (film series)",
-  "Killing of Jordan Neely",
-  "Sarah Chihaya",
-  "Corey Rocchiccioli",
-  "Yair Lapid",
-  "Don McLean",
-  "The Murder of JonBenét Ramsey",
-  "Gadi Eisenkot",
-  "M110 Semi-Automatic Sniper System",
-  "Melissa Lucio",
+  "Kirkbi",
+  "Leader of the Opposition (Israel)",
+  "The Amazing Digital Circus",
+  "Michael Utting",
+  "Zero A. D.: The Birth of Christ",
+  "Punch (monkey)",
   "New Zealand cricket team in Australia in 2026–27",
-  "The Romantic Tour",
-  "Benjamin Netanyahu",
-  "List of Koffee with Karan episodes",
-  "Tyson Fury vs. Anthony Joshua"
+  "Yoram Cohen",
+  "2027 FIFA Women's World Cup",
+  "Anxiety (Doechii song)",
+  "András Gyürk"
  ]
 }
