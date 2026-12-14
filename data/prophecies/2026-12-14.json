@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T00:42:22+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the next generation biometric passports will no longer be issued on 21 December 2026.",
+   "due": "2026-12-21",
+   "topic": "other",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the 17261/17262 Guntur–Tiruchchirappalli Express will be extended to include Vellore, Tiruvannamalai, Villupuram, Vriddhachalam, Ariyalur, Srirangam and Tiruchirappalli as part of its route.",
+   "due": "2026-12-16",
+   "topic": "other",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that Serbia will declare national mourning for 3 days.",
+   "due": "2026-12-21",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a drone attack will occur in Norte de Santander Department, Colombia, injuring four or more people.",
+   "due": "2026-12-21",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that Vancouver Whitecaps FC will win the MLS Cup 2026.",
+   "due": "2026-12-18",
+   "topic": "sport",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the University of Louisville will win the national championship.",
+   "due": "2026-12-20",
+   "topic": "sport",
+   "confidence": "medium"
+  }
+ ]
+}

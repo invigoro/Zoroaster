@@ -1,37 +1,34 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 299,
+ "mass_editors": 302,
  "precision": {
   "model": {
-   "10": 0.1,
-   "50": 0.22,
-   "100": 0.16,
-   "1000": 0.061
+   "10": 0.2,
+   "50": 0.14,
+   "100": 0.13,
+   "1000": 0.055
   },
   "edits yesterday": {
-   "10": 0.0,
-   "50": 0.18,
-   "100": 0.11,
-   "1000": 0.056
+   "10": 0.1,
+   "50": 0.02,
+   "100": 0.03,
+   "1000": 0.04
   }
  },
  "hits": [
+  "Martin Bakole",
+  "2026–27 Boston Celtics season",
   "Naomi Whitehead",
   "2027 PDC World Darts Championship",
-  "Ethel Caterham",
-  "Dan Meuser",
-  "Jake Dickert",
-  "Kirkbi",
-  "Leader of the Opposition (Israel)",
-  "The Amazing Digital Circus",
-  "Michael Utting",
-  "Zero A. D.: The Birth of Christ",
-  "Punch (monkey)",
-  "New Zealand cricket team in Australia in 2026–27",
-  "Yoram Cohen",
-  "2027 FIFA Women's World Cup",
-  "Anxiety (Doechii song)",
-  "András Gyürk"
+  "Jake Lang",
+  "2026 Celebration Bowl",
+  "2026 G20 Miami summit",
+  "2026 United Nations Secretary-General selection",
+  "Kaleš bre Anǵo",
+  "Ducu Bertzi",
+  "Celebration Bowl",
+  "Bibisara Assaubayeva",
+  "Zero A. D.: The Birth of Christ"
  ]
 }

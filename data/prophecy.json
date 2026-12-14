@@ -1,41 +1,41 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T00:41:12+00:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T00:42:22+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that the 2026 G20 Miami Summit will have a focus on removing regulatory burdens, unlocking affordable and secure energy supply chains, and pioneering innovations in artificial intelligence and emerging technologies.",
-   "due": "2026-12-14",
-   "topic": "politics",
+   "text": "I predict that the next generation biometric passports will no longer be issued on 21 December 2026.",
+   "due": "2026-12-21",
+   "topic": "other",
    "confidence": "high"
   },
   {
-   "text": "I predict that the Russo-Ukrainian war will continue with Russian strikes in Ukraine resulting in at least 25 total casualties by the end of Sunday, 20 December 2026.",
-   "due": "2026-12-20",
+   "text": "I predict that the 17261/17262 Guntur–Tiruchchirappalli Express will be extended to include Vellore, Tiruvannamalai, Villupuram, Vriddhachalam, Ariyalur, Srirangam and Tiruchirappalli as part of its route.",
+   "due": "2026-12-16",
    "topic": "other",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that Serbia will declare national mourning for 3 days.",
+   "due": "2026-12-21",
+   "topic": "disaster",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the United States will launch another airstrike on a small boat allegedly linked to drug smuggling in the Pacific Ocean.",
-   "due": "2026-12-20",
+   "text": "I predict that a drone attack will occur in Norte de Santander Department, Colombia, injuring four or more people.",
+   "due": "2026-12-21",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the investigation into the Milwaukee Islamic Dawa Center shooting will result in charges being filed against two individuals related to the shooter by the end of Sunday, 20 December 2026, in the United States.",
-   "due": "2026-12-20",
-   "topic": "other",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Philippines will win the medal round and secure their third consecutive victory in the 2026 East Asia Baseball Cup, finishing with a total of three medals.",
-   "due": "2026-12-13",
+   "text": "I predict that Vancouver Whitecaps FC will win the MLS Cup 2026.",
+   "due": "2026-12-18",
    "topic": "sport",
    "confidence": "medium"
   },
   {
-   "text": "I predict that Finland wins the 2026 Men's World Floorball Championships.",
-   "due": "2026-12-13",
+   "text": "I predict that the University of Louisville will win the national championship.",
+   "due": "2026-12-20",
    "topic": "sport",
    "confidence": "medium"
   }
