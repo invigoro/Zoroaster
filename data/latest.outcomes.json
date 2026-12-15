@@ -1,34 +1,34 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 302,
+ "mass_editors": 304,
  "precision": {
   "model": {
-   "10": 0.2,
+   "10": 0.1,
    "50": 0.14,
    "100": 0.13,
-   "1000": 0.055
+   "1000": 0.05
   },
   "edits yesterday": {
-   "10": 0.1,
+   "10": 0.0,
    "50": 0.02,
    "100": 0.03,
-   "1000": 0.04
+   "1000": 0.035
   }
  },
  "hits": [
-  "Martin Bakole",
-  "2026–27 Boston Celtics season",
+  "Nicky Hilton",
+  "Hugo Calderano",
+  "South Korean passport",
   "Naomi Whitehead",
-  "2027 PDC World Darts Championship",
-  "Jake Lang",
-  "2026 Celebration Bowl",
-  "2026 G20 Miami summit",
-  "2026 United Nations Secretary-General selection",
-  "Kaleš bre Anǵo",
-  "Ducu Bertzi",
-  "Celebration Bowl",
-  "Bibisara Assaubayeva",
-  "Zero A. D.: The Birth of Christ"
+  "Dražen Kutleša",
+  "Schanuel's conjecture",
+  "2026 Transnistrian presidential election",
+  "Peter Butler (footballer, born 1966)",
+  "Paul Martin",
+  "Ulysses S. Grant",
+  "2026 ACC Under-19 Women's T20 Asia Cup",
+  "Fritz Senn",
+  "Pasqual Maragall"
  ]
 }

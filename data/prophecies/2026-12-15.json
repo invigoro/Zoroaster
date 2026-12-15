@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T00:41:27+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the 2026 G20 Miami Summit will result in a consensus on reducing trade barriers among most member nations, with the United States leading the push for environmental regulations and South American countries opposing.",
+   "due": "2026-12-15",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that clashes will continue to occur in Madaripur and Shariatpur Districts, Bangladesh, with at least 200 crude bombs exploding during the clashes by the end of Tuesday, 22 December 2026.",
+   "due": "2026-12-22",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that there will be at least two more drone attacks in Colombia, resulting in additional casualties, including both military and civilian victims, by the end of Tuesday, 22 December 2026.",
+   "due": "2026-12-22",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that at least 61 more bodies are recovered in Huining earthquake disaster by the end of Tuesday, 22 December 2026.",
+   "due": "2026-12-22",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the suspect will be charged with the murder by the end of Tuesday, 22 December 2026, and the case will be referred to a higher court in Norway.",
+   "due": "2026-12-22",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that Pakistan wins the 2026 ACC Under-19 Women's T20 Asia Cup",
+   "due": "2026-12-20",
+   "topic": "sport",
+   "confidence": "medium"
+  }
+ ]
+}
