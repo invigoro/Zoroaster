@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-15",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 285,
+ "precision": {
+  "model": {
+   "10": 0.2,
+   "50": 0.12,
+   "100": 0.1,
+   "1000": 0.049
+  },
+  "edits yesterday": {
+   "10": 0.2,
+   "50": 0.06,
+   "100": 0.05,
+   "1000": 0.036
+  }
+ },
+ "hits": [
+  "Raoni Metuktire",
+  "2026 G20 Miami summit",
+  "Hello Neighbor",
+  "The Lord of the Rings: The Hunt for Gollum",
+  "Paul Bracq",
+  "Graduation",
+  "2026 ACC Under-19 Women's T20 Asia Cup",
+  "Somali Airlines",
+  "Protist classification",
+  "Brian Eaton"
+ ]
+}

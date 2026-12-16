@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T00:44:08+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Philippines will continue to see high-profile convictions and arrests related to corruption cases, with at least one more important politician being convicted or arrested by the end of Wednesday, 23 December 2026.",
+   "due": "2026-12-23",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the governments of Zambia, Botswana, and Ethiopia will issue statements regarding the incident, and they will plan to increase cooperation on border security and search and rescue operations in the Zambezi River area.",
+   "due": "2026-12-23",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the execution of a prominent criminal leader's plan proceeds as intended in Japan.",
+   "due": "2026-12-23",
+   "topic": "crime",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the conflict in South Darfur will continue with military drone strikes targeting the Rapid Support Forces, resulting in at least 200 casualties by the end of Wednesday, 23 December 2026.",
+   "due": "2026-12-23",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the two birds featured on the new Euro banknotes will be the European robin and the golden eagle.",
+   "due": "2026-12-23",
+   "topic": "economy",
+   "confidence": "medium"
+  }
+ ]
+}
