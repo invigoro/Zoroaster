@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-17",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 268,
+ "precision": {
+  "model": {
+   "10": 0.4,
+   "50": 0.28,
+   "100": 0.18,
+   "1000": 0.05
+  },
+  "edits yesterday": {
+   "10": 0.3,
+   "50": 0.08,
+   "100": 0.07,
+   "1000": 0.036
+  }
+ },
+ "hits": [
+  "Orian Goren",
+  "Anna's Archive",
+  "Dune: Part Three",
+  "Markiyan Kamysh",
+  "Eskimo curlew",
+  "Peter Parker (2002 film series character)",
+  "Avengers: Doomsday",
+  "Santa Claus",
+  "Revolutionary Communist International",
+  "Impeachment trial of Sara Duterte",
+  "2027 World Rally Championship",
+  "James McConnell (footballer, born 2004)",
+  "Daniel Cronin (bishop)",
+  "Edward Vrdolyak",
+  "2026–27 Coppa Italia",
+  "2027 in animation",
+  "Asiana Airlines",
+  "Conor McGinn"
+ ]
+}

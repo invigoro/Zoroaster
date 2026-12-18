@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T00:43:11+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Epstein Files Transparency Act will require the U.S. Department of Justice to release the Epstein files by December 19, 2026.",
+   "due": "2026-12-18",
+   "topic": "other",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the world premiere of the film All of a Sudden will take place at the Cannes Film Festival.",
+   "due": "2026-12-18",
+   "topic": "culture",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Strait of Hormuz will see at least one more tanker attacked by the end of Friday, 25 December 2026, with the attack possibly involving Iranian forces.",
+   "due": "2026-12-25",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Peruvian health ministry will report an update on the dengue outbreak, with the number of cases exceeding 154,415 and the death toll reaching 193.",
+   "due": "2026-12-25",
+   "topic": "health",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that an important politician from Republika Srpska will deliver the speech at the inauguration ceremony.",
+   "due": "2026-12-25",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that at least 15 workers are injured in total this month in the Chittagong Hill Tracts conflict.",
+   "due": "2026-12-25",
+   "topic": "conflict",
+   "confidence": "low"
+  },
+  {
+   "text": "I predict that the Gaza humanitarian crisis will continue with over 160,000 displaced individuals by the end of Friday, 25 December 2026, with the majority of displacement occurring in neighboring countries.",
+   "due": "2026-12-25",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the new leader will be an important politician from the opposition party, and the transfer of authority will be peaceful but tense, with some demonstrations in urban areas and other significant cities in the Philippines.",
+   "due": "2026-12-25",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the European Union and India will sign the free trade agreement, with the signing ceremony held in Brussels, Belgium.",
+   "due": "2026-12-25",
+   "topic": "economy",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that two prominent individuals from Iran will file an appeal against a major court by the end of Friday, 25 December 2026.",
+   "due": "2026-12-25",
+   "topic": "crime",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,41 +1,39 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 285,
+ "mass_editors": 268,
  "precision": {
   "model": {
-   "10": 0.5,
-   "50": 0.3,
-   "100": 0.2,
-   "1000": 0.04
+   "10": 0.4,
+   "50": 0.28,
+   "100": 0.18,
+   "1000": 0.05
   },
   "edits yesterday": {
-   "10": 0.4,
-   "50": 0.16,
-   "100": 0.1,
-   "1000": 0.035
+   "10": 0.3,
+   "50": 0.08,
+   "100": 0.07,
+   "1000": 0.036
   }
  },
  "hits": [
-  "Somali Airlines",
+  "Orian Goren",
+  "Anna's Archive",
   "Dune: Part Three",
-  "Revolutionary Communist International",
-  "2026 G20 Miami summit",
-  "1984 New York City Subway shooting",
+  "Markiyan Kamysh",
   "Eskimo curlew",
+  "Peter Parker (2002 film series character)",
   "Avengers: Doomsday",
-  "Deaths in November 2026",
-  "Death and funeral of Sirikit",
-  "List of films considered as New Hollywood",
-  "Party for Socialism and Liberation",
-  "Sri Lankan cricket team in India in 2026–27",
-  "2027 PDC World Darts Championship",
-  "Luffy robberies",
+  "Santa Claus",
+  "Revolutionary Communist International",
+  "Impeachment trial of Sara Duterte",
   "2027 World Rally Championship",
-  "Bill Gothard",
-  "2026 ACC Under-19 Women's T20 Asia Cup",
-  "Killing of Alex Pretti",
-  "Graduation",
-  "Leonida"
+  "James McConnell (footballer, born 2004)",
+  "Daniel Cronin (bishop)",
+  "Edward Vrdolyak",
+  "2026–27 Coppa Italia",
+  "2027 in animation",
+  "Asiana Airlines",
+  "Conor McGinn"
  ]
 }
