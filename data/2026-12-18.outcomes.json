@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 282,
+ "precision": {
+  "model": {
+   "10": 0.2,
+   "50": 0.2,
+   "100": 0.18,
+   "1000": 0.061
+  },
+  "edits yesterday": {
+   "10": 0.3,
+   "50": 0.12,
+   "100": 0.09,
+   "1000": 0.033
+  }
+ },
+ "hits": [
+  "Peter Parker (2002 film series character)",
+  "Impeachment trial of Sara Duterte",
+  "Ted (franchise)",
+  "English cricket team in South Africa in 2026–27",
+  "Dune: Part Three",
+  "Sara Duterte 2028 presidential campaign",
+  "2028 Philippine presidential election",
+  "Epstein Files Transparency Act II",
+  "Avengers: Doomsday",
+  "All of a Sudden (2026 film)",
+  "Joshua Darden",
+  "House of Lords",
+  "Demographics of the United States",
+  "Avengers: Secret Wars",
+  "Michael Durrell",
+  "Asiana Airlines",
+  "Party for Socialism and Liberation",
+  "Loki (Marvel Cinematic Universe)"
+ ]
+}
