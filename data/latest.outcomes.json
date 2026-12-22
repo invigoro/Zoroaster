@@ -1,39 +1,35 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 282,
+ "mass_editors": 335,
  "precision": {
   "model": {
-   "10": 0.2,
-   "50": 0.2,
-   "100": 0.18,
-   "1000": 0.061
+   "10": 0.0,
+   "50": 0.14,
+   "100": 0.14,
+   "1000": 0.047
   },
   "edits yesterday": {
-   "10": 0.3,
-   "50": 0.12,
-   "100": 0.09,
+   "10": 0.1,
+   "50": 0.04,
+   "100": 0.05,
    "1000": 0.033
   }
  },
  "hits": [
-  "Peter Parker (2002 film series character)",
-  "Impeachment trial of Sara Duterte",
-  "Ted (franchise)",
-  "English cricket team in South Africa in 2026–27",
-  "Dune: Part Three",
-  "Sara Duterte 2028 presidential campaign",
-  "2028 Philippine presidential election",
-  "Epstein Files Transparency Act II",
-  "Avengers: Doomsday",
-  "All of a Sudden (2026 film)",
-  "Joshua Darden",
-  "House of Lords",
-  "Demographics of the United States",
-  "Avengers: Secret Wars",
-  "Michael Durrell",
-  "Asiana Airlines",
-  "Party for Socialism and Liberation",
-  "Loki (Marvel Cinematic Universe)"
+  "Salman Khan filmography",
+  "Glendale, Skye",
+  "NCAA Division I women's volleyball tournament",
+  "Bobby Barth",
+  "Starship flight 16",
+  "Birch and Swinnerton-Dyer conjecture",
+  "2027 Cricket World Cup Qualifier",
+  "Elena Langer",
+  "The Voice (American TV series) season 31",
+  "Solomon H. Snyder",
+  "Beast Games season 3",
+  "2026–27 North American winter",
+  "How to Train Your Dragon 2 (2027 film)",
+  "Russo brothers"
  ]
 }

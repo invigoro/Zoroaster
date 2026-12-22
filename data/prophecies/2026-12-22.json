@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T00:51:45+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that SpaceX will successfully catch the second-stage ship on the launch tower.",
+   "due": "2026-12-22",
+   "topic": "other",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Gaza war will continue with Israeli strikes killing at least five Palestinians and targeting areas in Gaza City.",
+   "due": "2026-12-29",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the conflict in South Kivu will continue with rebel forces advancing towards Uvira, capturing at least one more town along the way.",
+   "due": "2026-12-29",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that at least 100 people will be injured in total across all incidents this week in Bangladesh.",
+   "due": "2026-12-29",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that there will be at least two more strikes in Ukraine and two more strikes in Russia by the end of Tuesday, 29 December 2026.",
+   "due": "2026-12-29",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Darfur campaign will continue with another deadly drone strike hitting a crowded market in South Darfur, Sudan, resulting in over 43 casualties.",
+   "due": "2026-12-29",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the investigation into the 2022 Buffalo shooting will lead to charges against an important politician in a neighboring state by the end of Tuesday, 29 December 2026.",
+   "due": "2026-12-29",
+   "topic": "crime",
+   "confidence": "medium"
+  }
+ ]
+}

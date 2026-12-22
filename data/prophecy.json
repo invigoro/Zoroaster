@@ -1,54 +1,48 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T00:40:49+00:00",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T00:51:45+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that the Strait of Hormuz will see at least 10 additional tankers attacked in the next 7 days.",
-   "due": "2026-12-26",
+   "text": "I predict that SpaceX will successfully catch the second-stage ship on the launch tower.",
+   "due": "2026-12-22",
+   "topic": "other",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Gaza war will continue with Israeli strikes killing at least five Palestinians and targeting areas in Gaza City.",
+   "due": "2026-12-29",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the conflict in South Kivu will continue with rebel forces advancing towards Uvira, capturing at least one more town along the way.",
+   "due": "2026-12-29",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
    "text": "I predict that at least 100 people will be injured in total across all incidents this week in Bangladesh.",
-   "due": "2026-12-26",
+   "due": "2026-12-29",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that there will be at least two more drone attacks in different departments of Colombia, with one killing a soldier and wounding others, and another injuring civilians.",
-   "due": "2026-12-26",
+   "text": "I predict that there will be at least two more strikes in Ukraine and two more strikes in Russia by the end of Tuesday, 29 December 2026.",
+   "due": "2026-12-29",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that a prominent political body will vote to lift the blockade on Cuba, but only after Cuba agrees to allow major actors to assist in stabilizing the country's economy and infrastructure.",
-   "due": "2026-12-26",
-   "topic": "politics",
+   "text": "I predict that the Darfur campaign will continue with another deadly drone strike hitting a crowded market in South Darfur, Sudan, resulting in over 43 casualties.",
+   "due": "2026-12-29",
+   "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that at least 18 additional Palestinians will be killed and over 160,000 more refugee tents will be damaged by further flooding and storms in the Gaza Strip.",
-   "due": "2026-12-26",
-   "topic": "disaster",
-   "confidence": "low"
-  },
-  {
-   "text": "I predict that the appeals court will uphold the sentences, and no further legal action will be taken against the convicted individuals by the end of Saturday, 26 December 2026.",
-   "due": "2026-12-26",
+   "text": "I predict that the investigation into the 2022 Buffalo shooting will lead to charges against an important politician in a neighboring state by the end of Tuesday, 29 December 2026.",
+   "due": "2026-12-29",
    "topic": "crime",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the U.S. Department of State will designate another neo-Nazi group in Ukraine as a terrorist organization by the end of Saturday, 26 December 2026, bringing the total to two groups designated since the Maniac Murder Cult was listed.",
-   "due": "2026-12-26",
-   "topic": "crime",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Malian military will rescue more Chinese nationals from the Bougouni Region, and heightened security measures will be announced at the mining sites involving troops from China and Mali.",
-   "due": "2026-12-26",
-   "topic": "conflict",
    "confidence": "medium"
   }
  ]

@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-21",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 335,
+ "precision": {
+  "model": {
+   "10": 0.0,
+   "50": 0.14,
+   "100": 0.14,
+   "1000": 0.047
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.04,
+   "100": 0.05,
+   "1000": 0.033
+  }
+ },
+ "hits": [
+  "Salman Khan filmography",
+  "Glendale, Skye",
+  "NCAA Division I women's volleyball tournament",
+  "Bobby Barth",
+  "Starship flight 16",
+  "Birch and Swinnerton-Dyer conjecture",
+  "2027 Cricket World Cup Qualifier",
+  "Elena Langer",
+  "The Voice (American TV series) season 31",
+  "Solomon H. Snyder",
+  "Beast Games season 3",
+  "2026–27 North American winter",
+  "How to Train Your Dragon 2 (2027 film)",
+  "Russo brothers"
+ ]
+}
