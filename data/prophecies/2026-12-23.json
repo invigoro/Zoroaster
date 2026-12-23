@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T00:41:04+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Gaza Strip will continue to experience Israeli attacks, resulting in at least 9 Palestinians killed and 32 injured by the end of Wednesday, 30 December 2026.",
+   "due": "2026-12-30",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the clashes and protests in Bangladesh will continue, with at least 15 people killed and over 100 others injured by the end of Wednesday, 30 December 2026.",
+   "due": "2026-12-30",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that Russian drone attacks will continue to target civilian infrastructure in Zaporizhzhia, resulting in at least 5 casualties.",
+   "due": "2026-12-30",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the investigation into the 2026 Barič explosions will continue, with Russia and Serbia exchanging accusations, and the death toll will increase to 20 by the end of Wednesday, 30 December 2026.",
+   "due": "2026-12-30",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the official announcement of the conviction will take place at the courthouse in Buffalo, New York, United States.",
+   "due": "2026-12-30",
+   "topic": "crime",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the financial sector of Australian organizations was most affected by the cyberattacks.",
+   "due": "2026-12-30",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Islamist insurgency in Niger will continue with another attack in the Tillabéri region, resulting in at least 13 casualties.",
+   "due": "2026-12-30",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a prominent armed group leader will assert more control within a major military organization, with at least one significant military position being taken over by them or their close associates by the end of Wednesday, 30 December 2026.",
+   "due": "2026-12-30",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that additional border checkpoints will be established in Yobe State by the end of Wednesday, 30 December 2026, to control the influx of Mahamid Arab nomads.",
+   "due": "2026-12-30",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the full $2 billion loan will be disbursed as planned to Senegal, but due to ongoing economic reforms and policy adjustments, the disbursement process will be delayed by two months, with the final amount being released in February 2027.",
+   "due": "2026-12-30",
+   "topic": "economy",
+   "confidence": "medium"
+  }
+ ]
+}
