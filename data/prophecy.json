@@ -1,66 +1,66 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T00:41:04+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T00:40:45+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that the Gaza Strip will continue to experience Israeli attacks, resulting in at least 9 Palestinians killed and 32 injured by the end of Wednesday, 30 December 2026.",
-   "due": "2026-12-30",
+   "text": "I predict that at least six Palestinians are killed in Israeli strikes in the Gaza Strip over the next week.",
+   "due": "2026-12-31",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the clashes and protests in Bangladesh will continue, with at least 15 people killed and over 100 others injured by the end of Wednesday, 30 December 2026.",
-   "due": "2026-12-30",
+   "text": "I predict that the conflict in Bangladesh will continue, with at least 100 people injured by the end of Thursday, 31 December 2026.",
+   "due": "2026-12-31",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that Russian drone attacks will continue to target civilian infrastructure in Zaporizhzhia, resulting in at least 5 casualties.",
-   "due": "2026-12-30",
-   "topic": "conflict",
+   "text": "I predict that an important politician from the Philippines will be the first to address a prominent politician in their official capacity.",
+   "due": "2026-12-31",
+   "topic": "politics",
    "confidence": "medium"
-  },
-  {
-   "text": "I predict that the investigation into the 2026 Barič explosions will continue, with Russia and Serbia exchanging accusations, and the death toll will increase to 20 by the end of Wednesday, 30 December 2026.",
-   "due": "2026-12-30",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the official announcement of the conviction will take place at the courthouse in Buffalo, New York, United States.",
-   "due": "2026-12-30",
-   "topic": "crime",
-   "confidence": "high"
   },
   {
    "text": "I predict that the financial sector of Australian organizations was most affected by the cyberattacks.",
-   "due": "2026-12-30",
+   "due": "2026-12-31",
    "topic": "crime",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Islamist insurgency in Niger will continue with another attack in the Tillabéri region, resulting in at least 13 casualties.",
-   "due": "2026-12-30",
+   "text": "I predict that the 2026 Ebola epidemic has ended with all countries previously affected being declared free of the disease, but Kenya continues to monitor cases closely.",
+   "due": "2026-12-31",
+   "topic": "health",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the court will rule that the strike order was illegal and that the cancellation by prominent military officials was justified, with the decision being announced on the last day of the year, 31 December 2026, and involving Israel and Iran.",
+   "due": "2026-12-31",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Baltic states and Finland experience at least one more drone incursion, with a drone being intercepted near the town of Pihtipudas in Central Finland.",
+   "due": "2026-12-31",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that a prominent armed group leader will assert more control within a major military organization, with at least one significant military position being taken over by them or their close associates by the end of Wednesday, 30 December 2026.",
-   "due": "2026-12-30",
-   "topic": "politics",
+   "text": "I predict that at least 8 civilians will be killed and 19 will be injured in additional airstrikes in Afghanistan by the end of Thursday, 31 December 2026.",
+   "due": "2026-12-31",
+   "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that additional border checkpoints will be established in Yobe State by the end of Wednesday, 30 December 2026, to control the influx of Mahamid Arab nomads.",
-   "due": "2026-12-30",
-   "topic": "politics",
-   "confidence": "medium"
+   "text": "I predict that ethnic violence in South Sudan will continue in Warrap state, with clashes involving at least 20 people killed by the end of Thursday, 31 December 2026.",
+   "due": "2026-12-31",
+   "topic": "conflict",
+   "confidence": "low"
   },
   {
-   "text": "I predict that the full $2 billion loan will be disbursed as planned to Senegal, but due to ongoing economic reforms and policy adjustments, the disbursement process will be delayed by two months, with the final amount being released in February 2027.",
-   "due": "2026-12-30",
-   "topic": "economy",
+   "text": "I predict that the North American box office revenue will reach $10 billion by the end of December 2026, surpassing the previous record set in 2019.",
+   "due": "2026-12-31",
+   "topic": "culture",
    "confidence": "medium"
   }
  ]
