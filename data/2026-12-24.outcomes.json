@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-24",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 274,
+ "precision": {
+  "model": {
+   "10": 0.2,
+   "50": 0.2,
+   "100": 0.16,
+   "1000": 0.047
+  },
+  "edits yesterday": {
+   "10": 0.3,
+   "50": 0.1,
+   "100": 0.05,
+   "1000": 0.036
+  }
+ },
+ "hits": [
+  "Cayetana Álvarez de Toledo",
+  "Giuseppe Piromalli (born 1945)",
+  "Jumanji: Open World",
+  "Scott Eastwood",
+  "The Angry Birds Movie 3",
+  "Personal life of Clint Eastwood",
+  "Werwulf",
+  "Deputy Prime Minister of Malaysia",
+  "List of roles and awards of Tom Holland",
+  "Tito Sotto",
+  "Sondra Locke",
+  "King (2026 film)",
+  "Russell Hoult",
+  "Helen Gamboa",
+  "2027 CONCACAF Champions Cup",
+  "Bobby Shantz"
+ ]
+}

@@ -1,35 +1,37 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 299,
+ "mass_editors": 274,
  "precision": {
   "model": {
    "10": 0.2,
    "50": 0.2,
-   "100": 0.14,
-   "1000": 0.046
+   "100": 0.16,
+   "1000": 0.047
   },
   "edits yesterday": {
-   "10": 0.1,
+   "10": 0.3,
    "50": 0.1,
-   "100": 0.07,
-   "1000": 0.042
+   "100": 0.05,
+   "1000": 0.036
   }
  },
  "hits": [
-  "Marco Lopez (actor)",
-  "Tommy DeVito (American football)",
-  "Magneto (film character)",
-  "American Red Cross National Headquarters",
-  "Alvin Plantinga",
-  "John McEntee (political aide)",
   "Cayetana Álvarez de Toledo",
-  "Tragedy Khadafi",
-  "William Kennedy (author)",
+  "Giuseppe Piromalli (born 1945)",
+  "Jumanji: Open World",
+  "Scott Eastwood",
   "The Angry Birds Movie 3",
-  "Islamophobic trope",
-  "Expansion of the NBA",
-  "The Secret Diary of Adrian Mole, Aged 13¾ (2026 TV series)",
-  "Leon Hart"
+  "Personal life of Clint Eastwood",
+  "Werwulf",
+  "Deputy Prime Minister of Malaysia",
+  "List of roles and awards of Tom Holland",
+  "Tito Sotto",
+  "Sondra Locke",
+  "King (2026 film)",
+  "Russell Hoult",
+  "Helen Gamboa",
+  "2027 CONCACAF Champions Cup",
+  "Bobby Shantz"
  ]
 }

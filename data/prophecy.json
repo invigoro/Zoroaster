@@ -1,66 +1,66 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T00:40:45+00:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T00:40:45+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that at least six Palestinians are killed in Israeli strikes in the Gaza Strip over the next week.",
-   "due": "2026-12-31",
+   "text": "I predict that 25 December will again be declared a holiday in Cuba.",
+   "due": "2026-12-25",
+   "topic": "other",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Strait of Hormuz will see at least one more incident involving a ship or vessel being attacked, likely involving Iran and Saudi Arabia.",
+   "due": "2027-01-01",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the conflict in Bangladesh will continue, with at least 100 people injured by the end of Thursday, 31 December 2026.",
-   "due": "2026-12-31",
-   "topic": "conflict",
+   "text": "I predict that the investigation into the Kulti coal mine disaster will lead to the arrest of three additional executives by the end of Friday, 1 January 2027, facing charges of negligence and causing death by negligence.",
+   "due": "2027-01-01",
+   "topic": "disaster",
    "confidence": "medium"
   },
   {
-   "text": "I predict that an important politician from the Philippines will be the first to address a prominent politician in their official capacity.",
-   "due": "2026-12-31",
+   "text": "I predict that the inauguration will take place in the Philippine Congress.",
+   "due": "2027-01-01",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that a prominent individual from Guyana will receive the majority of votes for a major leadership position within an international organization.",
+   "due": "2027-01-01",
    "topic": "politics",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the financial sector of Australian organizations was most affected by the cyberattacks.",
-   "due": "2026-12-31",
-   "topic": "crime",
+   "text": "I predict that the Afghan Taliban government continues to face airstrikes from Pakistan in the southern provinces of Afghanistan, resulting in at least 8 civilian casualties by the end of Friday, 1 January 2027.",
+   "due": "2027-01-01",
+   "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the 2026 Ebola epidemic has ended with all countries previously affected being declared free of the disease, but Kenya continues to monitor cases closely.",
-   "due": "2026-12-31",
+   "text": "I predict that a prominent law enforcement agency and a major transportation authority will lead the investigation and the preliminary findings will indicate that an employee had a history of mental health issues, leading to their erratic behavior on highways.",
+   "due": "2027-01-01",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that Kenya will be removed from the list of countries with active Ebola transmission by the end of Friday, 1 January 2027.",
+   "due": "2027-01-01",
    "topic": "health",
    "confidence": "high"
   },
   {
-   "text": "I predict that the court will rule that the strike order was illegal and that the cancellation by prominent military officials was justified, with the decision being announced on the last day of the year, 31 December 2026, and involving Israel and Iran.",
-   "due": "2026-12-31",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Baltic states and Finland experience at least one more drone incursion, with a drone being intercepted near the town of Pihtipudas in Central Finland.",
-   "due": "2026-12-31",
+   "text": "I predict that the Baltic states and Finland continue to experience drone incursions, with at least one more incident involving a shoot-down by a Finnish military aircraft near the town of Pihtipudas by the end of Friday, 1 January 2027.",
+   "due": "2027-01-01",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that at least 8 civilians will be killed and 19 will be injured in additional airstrikes in Afghanistan by the end of Thursday, 31 December 2026.",
-   "due": "2026-12-31",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that ethnic violence in South Sudan will continue in Warrap state, with clashes involving at least 20 people killed by the end of Thursday, 31 December 2026.",
-   "due": "2026-12-31",
-   "topic": "conflict",
-   "confidence": "low"
-  },
-  {
-   "text": "I predict that the North American box office revenue will reach $10 billion by the end of December 2026, surpassing the previous record set in 2019.",
-   "due": "2026-12-31",
-   "topic": "culture",
+   "text": "I predict that a prominent legal body's decision on a former military figure for breaching a foreign embassy in a Japanese city will be confirmed by a higher judicial authority in Japan.",
+   "due": "2027-01-01",
+   "topic": "crime",
    "confidence": "medium"
   }
  ]
