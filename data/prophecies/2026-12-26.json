@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T00:39:45+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the mini series titled 'Tokyo Revengers' will air in Japan, but the exact date is not specified.",
+   "due": "2026-12-26",
+   "topic": "other",
+   "confidence": "low"
+  },
+  {
+   "text": "I predict that at least six Palestinians will be killed in Israeli strikes in the Gaza Strip by the end of Saturday, 2 January 2027.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Siege of Taiz will continue, with the Saudi-led coalition capturing a small area of the city, while the Houthis hold onto their current positions.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the conflict in Bangladesh will continue, with clashes occurring in at least 15 districts by the end of Saturday, 2 January 2027.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Sudanese People's Armed Forces will launch another ground operation against the Rapid Support Forces in South Darfur, targeting positions near Nyala.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Nigerian government and an international human rights organization will release their findings on the incident.",
+   "due": "2027-01-02",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a prominent legal body's decision on a former military figure for breaching a foreign embassy in a Japanese city will be confirmed by a higher judicial authority in Japan.",
+   "due": "2027-01-02",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that there will be another car bombing in Mezzeh, Damascus, Syria, resulting in between three and seven casualties.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the state of emergency in Christchurch and Selwyn District remains in effect, with at least one more home destroyed by the fire.",
+   "due": "2027-01-02",
+   "topic": "disaster",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,66 +1,60 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T00:40:45+00:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T00:39:45+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that 25 December will again be declared a holiday in Cuba.",
-   "due": "2026-12-25",
+   "text": "I predict that the mini series titled 'Tokyo Revengers' will air in Japan, but the exact date is not specified.",
+   "due": "2026-12-26",
    "topic": "other",
-   "confidence": "medium"
+   "confidence": "low"
   },
   {
-   "text": "I predict that the Strait of Hormuz will see at least one more incident involving a ship or vessel being attacked, likely involving Iran and Saudi Arabia.",
-   "due": "2027-01-01",
+   "text": "I predict that at least six Palestinians will be killed in Israeli strikes in the Gaza Strip by the end of Saturday, 2 January 2027.",
+   "due": "2027-01-02",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the investigation into the Kulti coal mine disaster will lead to the arrest of three additional executives by the end of Friday, 1 January 2027, facing charges of negligence and causing death by negligence.",
-   "due": "2027-01-01",
+   "text": "I predict that the Siege of Taiz will continue, with the Saudi-led coalition capturing a small area of the city, while the Houthis hold onto their current positions.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the conflict in Bangladesh will continue, with clashes occurring in at least 15 districts by the end of Saturday, 2 January 2027.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Sudanese People's Armed Forces will launch another ground operation against the Rapid Support Forces in South Darfur, targeting positions near Nyala.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Nigerian government and an international human rights organization will release their findings on the incident.",
+   "due": "2027-01-02",
    "topic": "disaster",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the inauguration will take place in the Philippine Congress.",
-   "due": "2027-01-01",
-   "topic": "politics",
-   "confidence": "high"
-  },
-  {
-   "text": "I predict that a prominent individual from Guyana will receive the majority of votes for a major leadership position within an international organization.",
-   "due": "2027-01-01",
-   "topic": "politics",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Afghan Taliban government continues to face airstrikes from Pakistan in the southern provinces of Afghanistan, resulting in at least 8 civilian casualties by the end of Friday, 1 January 2027.",
-   "due": "2027-01-01",
-   "topic": "conflict",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that a prominent law enforcement agency and a major transportation authority will lead the investigation and the preliminary findings will indicate that an employee had a history of mental health issues, leading to their erratic behavior on highways.",
-   "due": "2027-01-01",
-   "topic": "disaster",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that Kenya will be removed from the list of countries with active Ebola transmission by the end of Friday, 1 January 2027.",
-   "due": "2027-01-01",
-   "topic": "health",
-   "confidence": "high"
-  },
-  {
-   "text": "I predict that the Baltic states and Finland continue to experience drone incursions, with at least one more incident involving a shoot-down by a Finnish military aircraft near the town of Pihtipudas by the end of Friday, 1 January 2027.",
-   "due": "2027-01-01",
-   "topic": "conflict",
    "confidence": "medium"
   },
   {
    "text": "I predict that a prominent legal body's decision on a former military figure for breaching a foreign embassy in a Japanese city will be confirmed by a higher judicial authority in Japan.",
-   "due": "2027-01-01",
+   "due": "2027-01-02",
    "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that there will be another car bombing in Mezzeh, Damascus, Syria, resulting in between three and seven casualties.",
+   "due": "2027-01-02",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the state of emergency in Christchurch and Selwyn District remains in effect, with at least one more home destroyed by the fire.",
+   "due": "2027-01-02",
+   "topic": "disaster",
    "confidence": "medium"
   }
  ]

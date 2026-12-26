@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-25",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 229,
+ "precision": {
+  "model": {
+   "10": 0.1,
+   "50": 0.18,
+   "100": 0.14,
+   "1000": 0.04
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.04,
+   "100": 0.05,
+   "1000": 0.029
+  }
+ },
+ "hits": [
+  "Christmas Eve",
+  "Apollo 8",
+  "King (2026 film)",
+  "Cédric Doumbé",
+  "Elf (film)",
+  "PB/5 pedestrian crossing button",
+  "Athimanoharam",
+  "Aryan Khan",
+  "Emily in Paris",
+  "Late December 2026 North American storm complex",
+  "Werwulf",
+  "Gottlieb Daimler",
+  "Michael Holroyd",
+  "Jake Paul"
+ ]
+}

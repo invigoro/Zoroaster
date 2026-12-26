@@ -1,37 +1,35 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 274,
+ "mass_editors": 229,
  "precision": {
   "model": {
-   "10": 0.2,
-   "50": 0.2,
-   "100": 0.16,
-   "1000": 0.047
+   "10": 0.1,
+   "50": 0.18,
+   "100": 0.14,
+   "1000": 0.04
   },
   "edits yesterday": {
-   "10": 0.3,
-   "50": 0.1,
+   "10": 0.1,
+   "50": 0.04,
    "100": 0.05,
-   "1000": 0.036
+   "1000": 0.029
   }
  },
  "hits": [
-  "Cayetana Álvarez de Toledo",
-  "Giuseppe Piromalli (born 1945)",
-  "Jumanji: Open World",
-  "Scott Eastwood",
-  "The Angry Birds Movie 3",
-  "Personal life of Clint Eastwood",
-  "Werwulf",
-  "Deputy Prime Minister of Malaysia",
-  "List of roles and awards of Tom Holland",
-  "Tito Sotto",
-  "Sondra Locke",
+  "Christmas Eve",
+  "Apollo 8",
   "King (2026 film)",
-  "Russell Hoult",
-  "Helen Gamboa",
-  "2027 CONCACAF Champions Cup",
-  "Bobby Shantz"
+  "Cédric Doumbé",
+  "Elf (film)",
+  "PB/5 pedestrian crossing button",
+  "Athimanoharam",
+  "Aryan Khan",
+  "Emily in Paris",
+  "Late December 2026 North American storm complex",
+  "Werwulf",
+  "Gottlieb Daimler",
+  "Michael Holroyd",
+  "Jake Paul"
  ]
 }
