@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T00:40:03+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the name of the new sub-unit will be Mimigumo and it will consist of the members Music, Jaa, and Kaimook.",
+   "due": "2026-12-28",
+   "topic": "culture",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the allegations of dishonesty and falsification by law enforcement officials will be confirmed, but the link between an influential individual's financial investments and industry deregulation will be refuted.",
+   "due": "2026-12-31",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that more injuries and property damage will occur in various districts across Bangladesh as protests continue, particularly in Dhaka, Barishal, and Chattogram, with clashes between prominent political party supporters leading to at least 100 injuries.",
+   "due": "2027-01-03",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Gaza war will continue with at least six Palestinians killed and dozens injured by the end of Sunday, 3 January 2027.",
+   "due": "2027-01-03",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that prominent armed groups or allied entities carry out at least one more drone strike in populated areas of South Darfur, possibly targeting a major city.",
+   "due": "2027-01-03",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the government of Nigeria will announce new safety protocols for future food distributions, specifically mentioning the Bauchi State incident, but the implementation of these protocols will be delayed due to ongoing logistical challenges in other states.",
+   "due": "2027-01-03",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the crush in Calabar, Cross River State, Nigeria, will be found to have been caused by a combination of human error and structural issues at the event venue, with an important politician from the local government being implicated in the miscommunication that led to the tragedy.",
+   "due": "2027-01-03",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the state of emergency in Christchurch and Selwyn District is extended, affecting an additional area of land.",
+   "due": "2027-01-03",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the investigation into the 2026 St. Petersburg, Florida, stabbing will continue, with law enforcement interviewing witnesses from at least three different states by the end of Sunday, 3 January 2027.",
+   "due": "2027-01-03",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that other media outlets will also face similar bans or restrictions in at least two additional cities in Pakistan by the end of Sunday, 3 January 2027.",
+   "due": "2027-01-03",
+   "topic": "politics",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,35 +1,38 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 229,
+ "mass_editors": 270,
  "precision": {
   "model": {
-   "10": 0.1,
-   "50": 0.18,
-   "100": 0.14,
-   "1000": 0.04
+   "10": 0.5,
+   "50": 0.22,
+   "100": 0.17,
+   "1000": 0.046
   },
   "edits yesterday": {
    "10": 0.1,
-   "50": 0.04,
-   "100": 0.05,
-   "1000": 0.029
+   "50": 0.02,
+   "100": 0.02,
+   "1000": 0.028
   }
  },
  "hits": [
-  "Christmas Eve",
-  "Apollo 8",
-  "King (2026 film)",
-  "Cédric Doumbé",
-  "Elf (film)",
-  "PB/5 pedestrian crossing button",
-  "Athimanoharam",
-  "Aryan Khan",
-  "Emily in Paris",
-  "Late December 2026 North American storm complex",
+  "Ted Grossman (stuntman)",
+  "Harry Potter (TV series)",
   "Werwulf",
-  "Gottlieb Daimler",
-  "Michael Holroyd",
-  "Jake Paul"
+  "Mr. Irrelevant (film)",
+  "Jumanji",
+  "It's a Wonderful Life",
+  "List of Strictly Come Dancing specials",
+  "Jumanji: Open World",
+  "Arabella Stanton",
+  "Mick Carter",
+  "Irandu Vaanam",
+  "Oswald (2027 TV series)",
+  "Anneli Saaristo",
+  "NBA Christmas games",
+  "Ideal School and College",
+  "BNK48",
+  "The Greatest Showdown"
  ]
 }
