@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T00:41:06+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Strait of Hormuz will continue to experience attacks, with at least one more attack occurring there by the end of Monday, 4 January 2027, involving either a major actor or another major actor.",
+   "due": "2027-01-04",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that clashes between prominent politicians and major politicians' supporters will continue in various districts of Bangladesh, with at least 100 people injured and several properties damaged.",
+   "due": "2027-01-04",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Paraguayan government will announce the voluntary evacuation of an additional 5 towns due to rising river levels caused by El Niño.",
+   "due": "2027-01-04",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv, Sloviansk, and Zaporizhzhia.",
+   "due": "2027-01-04",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the government of Nigeria will announce new safety protocols for future food distributions, specifically mentioning the Bauchi State incident, but the implementation of these protocols will be delayed due to ongoing logistical challenges in other states.",
+   "due": "2027-01-04",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a prominent political figure will receive the most votes and become the next leader of Serbia.",
+   "due": "2027-01-04",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the perpetrator will be charged with multiple counts of murder and attempted murder by the end of Monday, 4 January 2027.",
+   "due": "2027-01-04",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a prominent group issues a statement on the incident, but does not impose sanctions on any country.",
+   "due": "2027-01-04",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the exclusion of the mentioned individuals from the preliminary list will be due to their involvement in past political violence and corruption allegations, and this decision will be finalized by the Haitian electoral commission by the end of Monday, 4 January 2027.",
+   "due": "2027-01-04",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the ban on Al Jazeera's operations in Pakistan will be upheld by the end of Monday, 4 January 2027, with the office remaining closed in Islamabad.",
+   "due": "2027-01-04",
+   "topic": "politics",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,38 +1,40 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 270,
+ "mass_editors": 261,
  "precision": {
   "model": {
-   "10": 0.5,
-   "50": 0.22,
-   "100": 0.17,
-   "1000": 0.046
+   "10": 0.3,
+   "50": 0.24,
+   "100": 0.19,
+   "1000": 0.05
   },
   "edits yesterday": {
    "10": 0.1,
-   "50": 0.02,
-   "100": 0.02,
-   "1000": 0.028
+   "50": 0.04,
+   "100": 0.03,
+   "1000": 0.035
   }
  },
  "hits": [
-  "Ted Grossman (stuntman)",
-  "Harry Potter (TV series)",
-  "Werwulf",
-  "Mr. Irrelevant (film)",
-  "Jumanji",
-  "It's a Wonderful Life",
-  "List of Strictly Come Dancing specials",
+  "USS Hershel \"Woody\" Williams",
   "Jumanji: Open World",
+  "Political views of J. K. Rowling",
+  "Boxing Day",
+  "Dominic McLaughlin",
   "Arabella Stanton",
-  "Mick Carter",
-  "Irandu Vaanam",
-  "Oswald (2027 TV series)",
-  "Anneli Saaristo",
-  "NBA Christmas games",
-  "Ideal School and College",
+  "Justin Rigali",
+  "Mr. Irrelevant (film)",
   "BNK48",
-  "The Greatest Showdown"
+  "2028 Under-19 Cricket World Cup qualification",
+  "Line 22 (Beijing Subway)",
+  "Million Dollar Baby",
+  "Hideshi Hino",
+  "Godfrey Bitok",
+  "Amir (film)",
+  "Will Howard (American football)",
+  "Jumanji",
+  "India–Pakistan war of 1947–1948",
+  "Diatonic and chromatic"
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-27",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 261,
+ "precision": {
+  "model": {
+   "10": 0.3,
+   "50": 0.24,
+   "100": 0.19,
+   "1000": 0.05
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.04,
+   "100": 0.03,
+   "1000": 0.035
+  }
+ },
+ "hits": [
+  "USS Hershel \"Woody\" Williams",
+  "Jumanji: Open World",
+  "Political views of J. K. Rowling",
+  "Boxing Day",
+  "Dominic McLaughlin",
+  "Arabella Stanton",
+  "Justin Rigali",
+  "Mr. Irrelevant (film)",
+  "BNK48",
+  "2028 Under-19 Cricket World Cup qualification",
+  "Line 22 (Beijing Subway)",
+  "Million Dollar Baby",
+  "Hideshi Hino",
+  "Godfrey Bitok",
+  "Amir (film)",
+  "Will Howard (American football)",
+  "Jumanji",
+  "India–Pakistan war of 1947–1948",
+  "Diatonic and chromatic"
+ ]
+}
