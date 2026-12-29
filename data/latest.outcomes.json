@@ -1,40 +1,37 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 261,
+ "mass_editors": 292,
  "precision": {
   "model": {
-   "10": 0.3,
-   "50": 0.24,
-   "100": 0.19,
-   "1000": 0.05
+   "10": 0.2,
+   "50": 0.26,
+   "100": 0.16,
+   "1000": 0.045
   },
   "edits yesterday": {
    "10": 0.1,
-   "50": 0.04,
-   "100": 0.03,
-   "1000": 0.035
+   "50": 0.12,
+   "100": 0.11,
+   "1000": 0.032
   }
  },
  "hits": [
-  "USS Hershel \"Woody\" Williams",
-  "Jumanji: Open World",
-  "Political views of J. K. Rowling",
-  "Boxing Day",
+  "2027 World Junior Ice Hockey Championships",
+  "Werwulf",
   "Dominic McLaughlin",
-  "Arabella Stanton",
-  "Justin Rigali",
-  "Mr. Irrelevant (film)",
-  "BNK48",
-  "2028 Under-19 Cricket World Cup qualification",
-  "Line 22 (Beijing Subway)",
-  "Million Dollar Baby",
   "Hideshi Hino",
-  "Godfrey Bitok",
-  "Amir (film)",
-  "Will Howard (American football)",
-  "Jumanji",
-  "India–Pakistan war of 1947–1948",
-  "Diatonic and chromatic"
+  "2027 Cricket World Cup Qualifier",
+  "2026 Serbian presidential election",
+  "2026–27 Jay Trophy",
+  "Beau Greaves",
+  "Radomir Saičić",
+  "Diatonic and chromatic",
+  "K. Jayakumar",
+  "2026 Metro Manila Film Festival",
+  "Justin Rigali",
+  "List of fatal crowd crushes",
+  "A Tale of Two Cities (2026 TV series)",
+  "USS Hershel \"Woody\" Williams"
  ]
 }

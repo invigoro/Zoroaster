@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T00:40:44+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that the Wrapped report covers the period from 1 January 2027 to 31 December 2026.",
+   "due": "2027-01-01",
+   "topic": "other",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the 2026 Yemen offensives and the 2026 Lebanon war will continue with strikes and clashes, with at least 18 people killed during fighting in Taiz, Yemen, and at least 2 people killed in an Israeli airstrike in Lebanon by the end of Tuesday, 5 January 2027.",
+   "due": "2027-01-05",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that clashes between prominent politicians and major politicians' supporters will continue, with at least 100 people injured in total by the end of Tuesday, 5 January 2027, in various districts of Bangladesh.",
+   "due": "2027-01-05",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the United States will launch another attack on Havana Harbor, causing international concern and condemnation.",
+   "due": "2027-01-05",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the trial of a prominent politician in India will continue, with at least one more hearing involving testimony from another prominent politician from Bangladesh.",
+   "due": "2027-01-05",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the construction sector in Libya creates new jobs for an important politician in the Government of National Stability.",
+   "due": "2027-01-05",
+   "topic": "economy",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Russo-Ukrainian war will continue with strikes in Kyiv and Kharkiv oblasts, causing at least 8 casualties in total.",
+   "due": "2027-01-05",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the conflict between the Sudanese Armed Forces and the Rapid Support Forces will continue along the Gallabat-Metemma border, with at least one more skirmish involving artillery fire by either side.",
+   "due": "2027-01-05",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the charges filed against the suspect will include multiple counts of attempted murder and assault with a deadly weapon, and that the witnesses will include several of the injured individuals and local law enforcement officers.",
+   "due": "2027-01-05",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the exclusion of the mentioned individuals from the preliminary list will be due to their involvement in past political violence and corruption allegations, and this decision will be finalized by the Haitian electoral commission by the end of Tuesday, 5 January 2027.",
+   "due": "2027-01-05",
+   "topic": "politics",
+   "confidence": "medium"
+  }
+ ]
+}
