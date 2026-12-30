@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T00:42:24+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that Spotify Wrapped will be released on Monday, 25 January 2027.",
+   "due": "2027-01-01",
+   "topic": "other",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that hundreds of people will continue to gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, with the protests continuing by the end of Wednesday, 6 January 2027.",
+   "due": "2027-01-06",
+   "topic": "conflict",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the total casualties from the Saudi Arabian airstrike on Mocha, Yemen, will be reported as 37 people killed by the end of Wednesday, 6 January 2027.",
+   "due": "2027-01-06",
+   "topic": "conflict",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that the El Niño event in Paraguay will continue to cause flooding and landslides, with at least 28 people affected and the Paraguay River reaching a record level in Asunción by the end of Wednesday, 6 January 2027.",
+   "due": "2027-01-06",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that eight people are killed in Russian attacks in Ukraine by the end of Wednesday, 6 January 2027.",
+   "due": "2027-01-06",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that more clashes will occur in Gopalganj and Narail, Bangladesh, particularly around the Benapole Border Crossing, involving supporters of a prominent political party and law enforcement.",
+   "due": "2027-01-06",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that at least 56 Chadian soldiers are killed in an attack by Boko Haram in the Lake Chad region this month.",
+   "due": "2027-01-06",
+   "topic": "conflict",
+   "confidence": "low"
+  },
+  {
+   "text": "I predict that the 25 suspended individuals will remain suspended, with no significant decision from a prominent judicial body by the end of Wednesday, 6 January 2027, leaving the situation unresolved.",
+   "due": "2027-01-06",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the cause of the accident will still be under investigation and no responsible parties will have been identified by the end of Wednesday, 6 January 2027.",
+   "due": "2027-01-06",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the coalition will present a unified plan for reunification to the international community, but it will face resistance from the Communal Democracy Party, leading to internal disagreements within the coalition.",
+   "due": "2027-01-06",
+   "topic": "politics",
+   "confidence": "medium"
+  }
+ ]
+}

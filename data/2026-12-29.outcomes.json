@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-29",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 310,
+ "precision": {
+  "model": {
+   "10": 0.4,
+   "50": 0.16,
+   "100": 0.14,
+   "1000": 0.046
+  },
+  "edits yesterday": {
+   "10": 0.1,
+   "50": 0.08,
+   "100": 0.05,
+   "1000": 0.036
+  }
+ },
+ "hits": [
+  "Jarman Impey",
+  "Year-in-review",
+  "2027 World Junior Ice Hockey Championships",
+  "Spotify Wrapped",
+  "Cuba",
+  "List of executions in Japan since 1993",
+  "Pranav V",
+  "Ice core",
+  "Julián Quiñones",
+  "Donroe Doctrine",
+  "List of mathematical discoveries made with artificial intelligence",
+  "Craig Baldwin",
+  "Dave Pensado",
+  "Rene Baterbonia"
+ ]
+}
