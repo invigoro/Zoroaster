@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-30",
+ "target": "a burst of edits by 2+ editors (mass editors left out)",
+ "mass_editors": 328,
+ "precision": {
+  "model": {
+   "10": 0.2,
+   "50": 0.14,
+   "100": 0.09,
+   "1000": 0.048
+  },
+  "edits yesterday": {
+   "10": 0.0,
+   "50": 0.1,
+   "100": 0.07,
+   "1000": 0.03
+  }
+ },
+ "hits": [
+  "2027 World Junior Ice Hockey Championships",
+  "Alexandr Wang",
+  "Jarman Impey",
+  "Cuba",
+  "Julián Herranz Casado",
+  "Year-in-review",
+  "Cam Crabtree",
+  "Jonathan Massaquoi",
+  "Foreign policy of the second Trump administration"
+ ]
+}

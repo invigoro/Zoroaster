@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T00:42:22+00:00",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "predictions": [
+  {
+   "text": "I predict that Russian attacks will continue to cause civilian casualties in multiple Ukrainian cities, including Kyiv, Kharkiv, and Odesa, resulting in at least 8 civilian deaths and dozens of injuries by the end of Thursday, 7 January 2027.",
+   "due": "2027-01-07",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that at least 200 soldiers are killed in total in attacks by Boko Haram in the Lake Chad region this month.",
+   "due": "2027-01-07",
+   "topic": "conflict",
+   "confidence": "low"
+  },
+  {
+   "text": "I predict that the new government of Northern Cyprus will propose a policy framework for reunification that includes a phased approach to political negotiations, with the first phase focusing on economic cooperation between the two sides of Cyprus.",
+   "due": "2027-01-07",
+   "topic": "politics",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Ivory Coast will continue to deploy military personnel to Haiti, bringing the total number of troops to over 750 by the end of Thursday, 7 January 2027.",
+   "due": "2027-01-07",
+   "topic": "conflict",
+   "confidence": "low"
+  },
+  {
+   "text": "I predict that the South Korean government will not announce any changes to its policy on foreign adoptions by the end of January 2027, and the practice of international adoption of South Korean children to nonrelatives will remain halted.",
+   "due": "2027-01-07",
+   "topic": "politics",
+   "confidence": "high"
+  },
+  {
+   "text": "I predict that Canada wins the gold medal in the 2027 World Junior Ice Hockey Championships.",
+   "due": "2027-01-05",
+   "topic": "sport",
+   "confidence": "medium"
+  }
+ ]
+}
