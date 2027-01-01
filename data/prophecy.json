@@ -1,40 +1,58 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T00:42:22+00:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T00:40:54+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that Russian attacks will continue to cause civilian casualties in multiple Ukrainian cities, including Kyiv, Kharkiv, and Odesa, resulting in at least 8 civilian deaths and dozens of injuries by the end of Thursday, 7 January 2027.",
-   "due": "2027-01-07",
+   "text": "I predict that the Saudi-led coalition and Yemen's internationally-recognized government will report the number and location of at least five additional naval mines laid by the Houthis in the southern Red Sea by the end of Friday, 8 January 2027.",
+   "due": "2027-01-08",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that at least 200 soldiers are killed in total in attacks by Boko Haram in the Lake Chad region this month.",
-   "due": "2027-01-07",
+   "text": "I predict that Russian attacks will continue to target civilian areas in Ukraine, with at least 8 people killed and utilities disrupted in Kharkiv, Kyiv, and Odesa.",
+   "due": "2027-01-08",
    "topic": "conflict",
-   "confidence": "low"
-  },
-  {
-   "text": "I predict that the new government of Northern Cyprus will propose a policy framework for reunification that includes a phased approach to political negotiations, with the first phase focusing on economic cooperation between the two sides of Cyprus.",
-   "due": "2027-01-07",
-   "topic": "politics",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the Ivory Coast will continue to deploy military personnel to Haiti, bringing the total number of troops to over 750 by the end of Thursday, 7 January 2027.",
-   "due": "2027-01-07",
+   "text": "I predict that the conflict between the Sudanese Armed Forces and the Rapid Support Forces continues in the region of Gedaref, with another airstrike resulting in the deaths of two civilians.",
+   "due": "2027-01-08",
    "topic": "conflict",
-   "confidence": "low"
+   "confidence": "medium"
   },
   {
-   "text": "I predict that the South Korean government will not announce any changes to its policy on foreign adoptions by the end of January 2027, and the practice of international adoption of South Korean children to nonrelatives will remain halted.",
-   "due": "2027-01-07",
-   "topic": "politics",
+   "text": "I predict that the court rules on the admissibility of evidence collected through the alleged use of Predator spyware, and the Greek government prohibits ministers and deputy ministers from testifying in the trial.",
+   "due": "2027-01-08",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the exact number of bodies recovered and identified from the 2026 Gurez avalanche disaster in Jammu and Kashmir, India, will be at least 65 by the end of Friday, 8 January 2027.",
+   "due": "2027-01-08",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the search for the missing individuals in Kinshasa continues, with no survivors found by the end of Friday, 8 January 2027.",
+   "due": "2027-01-08",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that a prominent individual involved in the building collapse case will be charged by the end of Friday, 8 January 2027, with the charges being filed in Germany.",
+   "due": "2027-01-08",
+   "topic": "crime",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the Zulia region of Venezuela will see an improvement in electricity supply first, with the Filiz Sultan barge starting to supply energy to the Venezuelan national grid.",
+   "due": "2027-01-08",
+   "topic": "economy",
    "confidence": "high"
   },
   {
-   "text": "I predict that Canada wins the gold medal in the 2027 World Junior Ice Hockey Championships.",
+   "text": "I predict that the United States team wins the gold medal at the 2027 World Junior Ice Hockey Championships.",
    "due": "2027-01-05",
    "topic": "sport",
    "confidence": "medium"
