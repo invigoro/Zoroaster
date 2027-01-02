@@ -1,10 +1,10 @@
 {
- "day": "2027-01-01",
- "updated": "2027-01-01T00:40:56+00:00",
+ "day": "2027-01-02",
+ "updated": "2027-01-02T00:41:19+00:00",
  "steps": {
-  "predict 2027-01-01": "ok",
-  "score 2026-12-31": "ok",
-  "prophesy 2027-01-01": "ok",
+  "predict 2027-01-02": "ok",
+  "score 2027-01-01": "ok",
+  "prophesy 2027-01-02": "ok",
   "refresh the forecasts page": "ok",
   "build the site": "ok"
  }

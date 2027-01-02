@@ -1,61 +1,67 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T00:40:54+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T00:41:17+00:00",
  "model": "Qwen/Qwen2.5-7B-Instruct",
  "predictions": [
   {
-   "text": "I predict that the Saudi-led coalition and Yemen's internationally-recognized government will report the number and location of at least five additional naval mines laid by the Houthis in the southern Red Sea by the end of Friday, 8 January 2027.",
-   "due": "2027-01-08",
+   "text": "I predict that the Yemeni Air Force will launch five airstrikes on Houthi positions in Taiz Governorate, Yemen, resulting in at least 18 casualties among the Houthi fighters.",
+   "due": "2027-01-09",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that Russian attacks will continue to target civilian areas in Ukraine, with at least 8 people killed and utilities disrupted in Kharkiv, Kyiv, and Odesa.",
-   "due": "2027-01-08",
+   "text": "I predict that the Colombian conflict will see another bombing by the Colombian military, resulting in at least 10 casualties in the Pamplona region.",
+   "due": "2027-01-09",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the conflict between the Sudanese Armed Forces and the Rapid Support Forces continues in the region of Gedaref, with another airstrike resulting in the deaths of two civilians.",
-   "due": "2027-01-08",
+   "text": "I predict that at least five countries join the protests against U.S. military strikes on Cuba.",
+   "due": "2027-01-09",
    "topic": "conflict",
    "confidence": "medium"
   },
   {
-   "text": "I predict that the court rules on the admissibility of evidence collected through the alleged use of Predator spyware, and the Greek government prohibits ministers and deputy ministers from testifying in the trial.",
-   "due": "2027-01-08",
-   "topic": "crime",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the exact number of bodies recovered and identified from the 2026 Gurez avalanche disaster in Jammu and Kashmir, India, will be at least 65 by the end of Friday, 8 January 2027.",
-   "due": "2027-01-08",
-   "topic": "disaster",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the search for the missing individuals in Kinshasa continues, with no survivors found by the end of Friday, 8 January 2027.",
-   "due": "2027-01-08",
-   "topic": "disaster",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that a prominent individual involved in the building collapse case will be charged by the end of Friday, 8 January 2027, with the charges being filed in Germany.",
-   "due": "2027-01-08",
-   "topic": "crime",
-   "confidence": "medium"
-  },
-  {
-   "text": "I predict that the Zulia region of Venezuela will see an improvement in electricity supply first, with the Filiz Sultan barge starting to supply energy to the Venezuelan national grid.",
-   "due": "2027-01-08",
+   "text": "I predict that at least 35 protesters and several Lebanese Armed Forces soldiers are injured in clashes with Hezbollah supporters in Beirut, Lebanon, by the end of Saturday, 9 January 2027.",
+   "due": "2027-01-09",
    "topic": "economy",
-   "confidence": "high"
+   "confidence": "medium"
   },
   {
-   "text": "I predict that the United States team wins the gold medal at the 2027 World Junior Ice Hockey Championships.",
+   "text": "I predict that at least three more civilians will be killed in similar incidents across Sudan by the end of Saturday, 9 January 2027.",
+   "due": "2027-01-09",
+   "topic": "conflict",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that at least 65 people will have been recovered and confirmed missing from the 2026 Gurez avalanche in Jammu and Kashmir, India, by the end of Saturday, 9 January 2027.",
+   "due": "2027-01-09",
+   "topic": "disaster",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the first major asset sales of Evergrande Group will occur in Guangzhou, China, with Chinese state-owned banks attending the initial auctions.",
+   "due": "2027-01-09",
+   "topic": "economy",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the government of Bangladesh will propose new financial regulations to prevent further bank failures, focusing on loan risk assessment and management, and these regulations will be announced by the central bank by the end of Saturday, 9 January 2027, involving the government and the central bank of Bangladesh.",
+   "due": "2027-01-09",
+   "topic": "economy",
+   "confidence": "medium"
+  },
+  {
+   "text": "I predict that the 2027 World Junior Ice Hockey Championships will end with Germany defeating Norway in the gold medal game.",
    "due": "2027-01-05",
    "topic": "sport",
    "confidence": "medium"
+  },
+  {
+   "text": "I predict that the 2027 United Cup will end with a score of 3-2 in favor of the Australian team.",
+   "due": "2027-01-02",
+   "topic": "sport",
+   "confidence": "low"
   }
  ]
 }

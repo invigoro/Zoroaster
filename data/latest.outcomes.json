@@ -1,30 +1,32 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "target": "a burst of edits by 2+ editors (mass editors left out)",
- "mass_editors": 298,
+ "mass_editors": 269,
  "precision": {
   "model": {
-   "10": 0.2,
-   "50": 0.1,
-   "100": 0.09,
-   "1000": 0.036
+   "10": 0.3,
+   "50": 0.12,
+   "100": 0.11,
+   "1000": 0.053
   },
   "edits yesterday": {
    "10": 0.0,
-   "50": 0.08,
+   "50": 0.06,
    "100": 0.05,
-   "1000": 0.029
+   "1000": 0.03
   }
  },
  "hits": [
+  "2027",
   "Alexandr Wang",
+  "John Connolly (FBI agent)",
   "2027 World Junior Ice Hockey Championships",
-  "Exo",
-  "Sadhana Shivdasani",
-  "Year-in-review",
-  "Diatonic and chromatic",
-  "Langlands program",
-  "Aaron Ramsey",
-  "Nick Park"
+  "Mary Bell",
+  "Connected Vehicle Security Act",
+  "Pendulum (2026 film)",
+  "Claude (AI)",
+  "Deaths in 2027",
+  "Rapid Support Forces",
+  "Kristaps Porziņģis"
  ]
 }
